@@ -1,0 +1,59 @@
+### FinTel – 3-Minute Project Presentation Script
+
+Good morning everyone.
+
+Our project is FinTel – Real-Time Financial News and Market Streaming Pipeline.
+
+The main objective of FinTel is to collect financial news and stock market data in real time, process both data streams, analyze the relationship between news sentiment and stock price movements, and present meaningful insights through a dashboard.
+
+Let me explain the complete workflow.
+
+First, we have the data ingestion phase.
+
+For financial news, we use Google News RSS to collect articles related to our selected 13 NSE-listed companies. We extract details such as the headline, URL, description, publication timestamp and publisher.
+
+After extraction, we apply two filtering mechanisms. The first is company matching, where we use company aliases and contextual keyword matching to identify news related to our target companies.
+
+The second is financial relevance filtering. Here, we use predefined financial categories and weighted keyword matching to calculate a relevance score. Promotional and irrelevant articles are rejected.
+
+For stock market data, we use IndianAPI as our primary source and Yahoo Finance as a fallback. The stock producer continuously fetches price updates.
+
+Next comes the Kafka streaming layer.
+
+We use Apache Kafka as our message broker. News and stock data are published into separate Kafka topics. This decouples data ingestion from downstream processing and allows different components to process the incoming events independently.
+
+After Kafka, the data enters the Bronze layer.
+
+Here, we store the raw incoming news and stock records in Parquet format, along with relevant metadata. This preserves the original data for further processing and auditing.
+
+Next is the Silver layer, where data cleaning and enrichment happen.
+
+For stock data, we use PySpark to validate records, standardize fields, remove duplicates and prepare the data for analytics.
+
+For news data, we clean the article content, remove duplicates, identify the corresponding company tickers and apply FinBERT for sentiment analysis. FinBERT identifies whether the news sentiment is positive, negative or neutral and generates a sentiment score.
+
+Once both streams are enriched, they enter the Gold layer.
+
+In Gold, we use Apache Spark Structured Streaming with three major processing queries.
+
+The first query performs stock aggregation using five-minute windows with a one-minute sliding interval and stores the results in the `gold_stock_metrics` table.
+
+The second query processes the enriched news sentiment data and stores the results in `gold_news_sentiment`.
+
+The third query performs a stream-stream join between stock data and news data using company symbols and matching event-time windows. This helps us analyze stock price movements alongside corresponding news sentiment.
+
+We also generate alerts based on configured conditions and use watermarking to handle late-arriving events.
+
+Finally, all the Gold outputs are stored in PostgreSQL across five tables: stock metrics, news sentiment, sentiment-price insights, alerts and audit records.
+
+Our final component is the Streamlit dashboard.
+
+The dashboard retrieves the processed Gold data from PostgreSQL and displays company-wise stock movements, financial news, sentiment analysis and alerts in a single interface.
+
+So, the complete workflow is:
+
+Google News RSS and Stock APIs → Kafka → Bronze → Silver → Gold → PostgreSQL → Streamlit Dashboard.
+
+To conclude, FinTel brings financial news and stock market data together, processes them through a streaming data pipeline, and transforms them into meaningful insights that help users understand the relationship between financial news and market movements.
+
+Thank you.
