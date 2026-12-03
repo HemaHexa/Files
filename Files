@@ -1,59 +1,12 @@
-### FinTel – 3-Minute Project Presentation Script
 
-Good morning everyone.
+(news_venv) C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze>python -c "from producers.news.entity_resolver import extract_company_mentions; print(extract_company_mentions('Reliance Industries announced an investment in India', 'Tata Motors reported quarterly results'))"
+[NER] Loading local spaCy model: C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\models\en_core_web_sm\en_core_web_sm-3.8.0
+['Reliance Industries', 'India Tata Motors']
 
-Our project is FinTel – Real-Time Financial News and Market Streaming Pipeline.
+(news_venv) C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze>python -c "from producers.news.rss_fetcher import fetch_indian_financial_news; a=fetch_indian_financial_news(); print('Accepted articles:',len(a)); print(a[:2])"
+[NER] Loading local spaCy model: C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\models\en_core_web_sm\en_core_web_sm-3.8.0
+[RSS] Queries: 6 | Retrieved: 290 | Unique URLs: 289 | Financially relevant: 95 | Failed queries: 0 | Fetch+filter: 15.81s
+Accepted articles: 95
+[{'title': 'SEBI Strengthens Business Continuity and Disaster Recovery Framework for MIIs - TaxGuru', 'title_detail': {'type': 'text/plain', 'language': None, 'base': '', 'value': 'SEBI Strengthens Business Continuity and Disaster Recovery Framework for MIIs - TaxGuru'}, 'links': [{'rel': 'alternate', 'type': 'text/html', 'href': 'https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnU4QkxSLWtDLXVQT0xvTEw1TnVlTGpXdXpJY2t1Z0xncVdFMmJxWTJSUDNqcE8yYU1YUXZNbkQzR09HR0xrdzJpMFRpVUloa0lWd0ljX2pxQ0JnS2tlRXlLaGl2SEs0Q3k3REw3bnBDMGNyQXVpMEN6SExBX0t3U1J1aE9sZFdPYVdqbzRCZlgyNFNhQzA4bXptc1FPTzA?oc=5'}], 'link': 'https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnU4QkxSLWtDLXVQT0xvTEw1TnVlTGpXdXpJY2t1Z0xncVdFMmJxWTJSUDNqcE8yYU1YUXZNbkQzR09HR0xrdzJpMFRpVUloa0lWd0ljX2pxQ0JnS2tlRXlLaGl2SEs0Q3k3REw3bnBDMGNyQXVpMEN6SExBX0t3U1J1aE9sZFdPYVdqbzRCZlgyNFNhQzA4bXptc1FPTzA?oc=5', 'id': 'CBMinwFBVV95cUxNVnU4QkxSLWtDLXVQT0xvTEw1TnVlTGpXdXpJY2t1Z0xncVdFMmJxWTJSUDNqcE8yYU1YUXZNbkQzR09HR0xrdzJpMFRpVUloa0lWd0ljX2pxQ0JnS2tlRXlLaGl2SEs0Q3k3REw3bnBDMGNyQXVpMEN6SExBX0t3U1J1aE9sZFdPYVdqbzRCZlgyNFNhQzA4bXptc1FPTzA', 'guidislink': False, 'published': 'Thu, 03 Dec 2026 13:45:20 GMT', 'published_parsed': time.struct_time(tm_year=2026, tm_mon=12, tm_mday=3, tm_hour=13, tm_min=45, tm_sec=20, tm_wday=3, tm_yday=337, tm_isdst=0), 'summary': '<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnU4QkxSLWtDLXVQT0xvTEw1TnVlTGpXdXpJY2t1Z0xncVdFMmJxWTJSUDNqcE8yYU1YUXZNbkQzR09HR0xrdzJpMFRpVUloa0lWd0ljX2pxQ0JnS2tlRXlLaGl2SEs0Q3k3REw3bnBDMGNyQXVpMEN6SExBX0t3U1J1aE9sZFdPYVdqbzRCZlgyNFNhQzA4bXptc1FPTzA?oc=5" target="_blank">SEBI Strengthens Business Continuity and Disaster Recovery Framework for MIIs</a>&nbsp;&nbsp;<font color="#6f6f6f">TaxGuru</font>', 'summary_detail': {'type': 'text/html', 'language': None, 'base': '', 'value': '<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnU4QkxSLWtDLXVQT0xvTEw1TnVlTGpXdXpJY2t1Z0xncVdFMmJxWTJSUDNqcE8yYU1YUXZNbkQzR09HR0xrdzJpMFRpVUloa0lWd0ljX2pxQ0JnS2tlRXlLaGl2SEs0Q3k3REw3bnBDMGNyQXVpMEN6SExBX0t3U1J1aE9sZFdPYVdqbzRCZlgyNFNhQzA4bXptc1FPTzA?oc=5" target="_blank">SEBI Strengthens Business Continuity and Disaster Recovery Framework for MIIs</a>&nbsp;&nbsp;<font color="#6f6f6f">TaxGuru</font>'}, 'source': {'href': 'https://taxguru.in', 'title': 'TaxGuru'}, 'retrieved_via': 'Google News RSS', 'publisher': 'TaxGuru', 'company_symbol': None, 'company_name': None, 'company_mentions': ['Strengthens Business Continuity', 'MIIs - TaxGuru', 'href="https://news.google.com'], 'search_query': 'India corporate governance SEBI RBI regulation business finance', 'published_at': '2026-12-03T13:45:20+00:00', 'filter_result': {'category': 'regulatory_legal', 'score': 5, 'reason': 'Meaningful financial news signals identified'}}, {'title': 'Travelstack Tech Share Price Today, Travelstack Tech Stock Price Live NSE/BSE Updates | The Economic Times - The Economic Times', 'title_detail': {'type': 'text/plain', 'language': None, 'base': '', 'value': 'Travelstack Tech Share Price Today, Travelstack Tech Stock Price Live NSE/BSE Updates | The Economic Times - The Economic Times'}, 'links': [{'rel': 'alternate', 'type': 'text/html', 'href': 'https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3VFanZtc1lPVmN5YTZuaHJCWWtkTFJBV2U0bHVYUmp3WmItblp2Mjd6UGZPUGVpSzRxaTNaVEduLVZkbkpPMnY1WTBrTWM4djBLTlBKa1hRbXFOdzJGcFJQODkxMl85YlBfaElmcnI5R0ZtV2otZmZ5QXp4emZEYTViRFBHU00ycnVndi1NSQ?oc=5'}], 'link': 'https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3VFanZtc1lPVmN5YTZuaHJCWWtkTFJBV2U0bHVYUmp3WmItblp2Mjd6UGZPUGVpSzRxaTNaVEduLVZkbkpPMnY1WTBrTWM4djBLTlBKa1hRbXFOdzJGcFJQODkxMl85YlBfaElmcnI5R0ZtV2otZmZ5QXp4emZEYTViRFBHU00ycnVndi1NSQ?oc=5', 'id': 'CBMijwFBVV95cUxNV3VFanZtc1lPVmN5YTZuaHJCWWtkTFJBV2U0bHVYUmp3WmItblp2Mjd6UGZPUGVpSzRxaTNaVEduLVZkbkpPMnY1WTBrTWM4djBLTlBKa1hRbXFOdzJGcFJQODkxMl85YlBfaElmcnI5R0ZtV2otZmZ5QXp4emZEYTViRFBHU00ycnVndi1NSQ', 'guidislink': False, 'published': 'Thu, 03 Dec 2026 08:00:36 GMT', 'published_parsed': time.struct_time(tm_year=2026, tm_mon=12, tm_mday=3, tm_hour=8, tm_min=0, tm_sec=36, tm_wday=3, tm_yday=337, tm_isdst=0), 'summary': '<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3VFanZtc1lPVmN5YTZuaHJCWWtkTFJBV2U0bHVYUmp3WmItblp2Mjd6UGZPUGVpSzRxaTNaVEduLVZkbkpPMnY1WTBrTWM4djBLTlBKa1hRbXFOdzJGcFJQODkxMl85YlBfaElmcnI5R0ZtV2otZmZ5QXp4emZEYTViRFBHU00ycnVndi1NSQ?oc=5" target="_blank">Travelstack Tech Share Price Today, Travelstack Tech Stock Price Live NSE/BSE Updates | The Economic Times</a>&nbsp;&nbsp;<font color="#6f6f6f">The Economic Times</font>', 'summary_detail': {'type': 'text/html', 'language': None, 'base': '', 'value': '<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3VFanZtc1lPVmN5YTZuaHJCWWtkTFJBV2U0bHVYUmp3WmItblp2Mjd6UGZPUGVpSzRxaTNaVEduLVZkbkpPMnY1WTBrTWM4djBLTlBKa1hRbXFOdzJGcFJQODkxMl85YlBfaElmcnI5R0ZtV2otZmZ5QXp4emZEYTViRFBHU00ycnVndi1NSQ?oc=5" target="_blank">Travelstack Tech Share Price Today, Travelstack Tech Stock Price Live NSE/BSE Updates | The Economic Times</a>&nbsp;&nbsp;<font color="#6f6f6f">The Economic Times</font>'}, 'source': {'href': 'https://economictimes.indiatimes.com', 'title': 'The Economic Times'}, 'retrieved_via': 'Google News RSS', 'publisher': 'The Economic Times', 'company_symbol': None, 'company_name': None, 'company_mentions': ['Travelstack Tech Share', 'Travelstack Tech Stock', 'The Economic Times - The Economic Times'], 'search_query': 'India stock market NSE BSE corporate results quarterly earnings', 'published_at': '2026-12-03T08:00:36+00:00', 'filter_result': {'category': 'stock_market_commentary', 'score': 3, 'reason': 'Meaningful financial news signals identified'}}]
 
-The main objective of FinTel is to collect financial news and stock market data in real time, process both data streams, analyze the relationship between news sentiment and stock price movements, and present meaningful insights through a dashboard.
-
-Let me explain the complete workflow.
-
-First, we have the data ingestion phase.
-
-For financial news, we use Google News RSS to collect articles related to our selected 13 NSE-listed companies. We extract details such as the headline, URL, description, publication timestamp and publisher.
-
-After extraction, we apply two filtering mechanisms. The first is company matching, where we use company aliases and contextual keyword matching to identify news related to our target companies.
-
-The second is financial relevance filtering. Here, we use predefined financial categories and weighted keyword matching to calculate a relevance score. Promotional and irrelevant articles are rejected.
-
-For stock market data, we use IndianAPI as our primary source and Yahoo Finance as a fallback. The stock producer continuously fetches price updates.
-
-Next comes the Kafka streaming layer.
-
-We use Apache Kafka as our message broker. News and stock data are published into separate Kafka topics. This decouples data ingestion from downstream processing and allows different components to process the incoming events independently.
-
-After Kafka, the data enters the Bronze layer.
-
-Here, we store the raw incoming news and stock records in Parquet format, along with relevant metadata. This preserves the original data for further processing and auditing.
-
-Next is the Silver layer, where data cleaning and enrichment happen.
-
-For stock data, we use PySpark to validate records, standardize fields, remove duplicates and prepare the data for analytics.
-
-For news data, we clean the article content, remove duplicates, identify the corresponding company tickers and apply FinBERT for sentiment analysis. FinBERT identifies whether the news sentiment is positive, negative or neutral and generates a sentiment score.
-
-Once both streams are enriched, they enter the Gold layer.
-
-In Gold, we use Apache Spark Structured Streaming with three major processing queries.
-
-The first query performs stock aggregation using five-minute windows with a one-minute sliding interval and stores the results in the `gold_stock_metrics` table.
-
-The second query processes the enriched news sentiment data and stores the results in `gold_news_sentiment`.
-
-The third query performs a stream-stream join between stock data and news data using company symbols and matching event-time windows. This helps us analyze stock price movements alongside corresponding news sentiment.
-
-We also generate alerts based on configured conditions and use watermarking to handle late-arriving events.
-
-Finally, all the Gold outputs are stored in PostgreSQL across five tables: stock metrics, news sentiment, sentiment-price insights, alerts and audit records.
-
-Our final component is the Streamlit dashboard.
-
-The dashboard retrieves the processed Gold data from PostgreSQL and displays company-wise stock movements, financial news, sentiment analysis and alerts in a single interface.
-
-So, the complete workflow is:
-
-Google News RSS and Stock APIs → Kafka → Bronze → Silver → Gold → PostgreSQL → Streamlit Dashboard.
-
-To conclude, FinTel brings financial news and stock market data together, processes them through a streaming data pipeline, and transforms them into meaningful insights that help users understand the relationship between financial news and market movements.
-
-Thank you.
+(news_venv) C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze>
