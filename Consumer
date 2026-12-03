@@ -1,0 +1,290 @@
+import json
+import time
+
+from datetime import datetime, timezone
+from kafka import KafkaConsumer
+from kafka.errors import KafkaError
+
+from config.settings import (
+    KAFKA_BOOTSTRAP_SERVERS,
+    NEWS_TOPIC
+)
+
+from spark_jobs.bronze_news_sink import BronzeNewsSink
+
+
+# ============================================================
+# CONFIGURATION
+# ============================================================
+
+PARQUET_CYCLE_SECONDS = 300
+POLL_TIMEOUT_MS = 1000
+MAX_POLL_RECORDS = 500
+
+
+# ============================================================
+# FINTEL BRONZE NEWS CONSUMER
+# ============================================================
+
+class NewsConsumer:
+
+    def __init__(self):
+
+        self.consumer = KafkaConsumer(
+            NEWS_TOPIC,
+
+            bootstrap_servers=KAFKA_BOOTSTRAP_SERVERS.split(","),
+
+            group_id="fintel-bronze-news-consumer",
+
+            enable_auto_commit=False,
+
+            auto_offset_reset="earliest",
+
+            value_deserializer=lambda value: json.loads(
+                value.decode("utf-8")
+            ),
+
+            key_deserializer=lambda key: (
+                key.decode("utf-8") if key else None
+            )
+        )
+
+        self.bronze_sink = BronzeNewsSink()
+
+        # Records collected during the current cycle.
+        self.pending_messages = []
+
+        # Time when the most recent Kafka message arrived.
+        self.last_message_time = None
+
+        print("\n==========================================")
+        print("       FINTEL BRONZE NEWS CONSUMER")
+        print("==========================================")
+        print(f"Kafka topic    : {NEWS_TOPIC}")
+        print(f"Bootstrap      : {KAFKA_BOOTSTRAP_SERVERS}")
+        print("Consumer group : fintel-bronze-news-consumer")
+        print("Auto commit    : Disabled")
+        print("Storage cycle  : 5 minutes")
+        print("Storage format : Parquet (Snappy)")
+        print("==========================================\n")
+
+    # ========================================================
+    # RECEIVE KAFKA MESSAGES
+    # ========================================================
+
+    def receive_messages(self):
+
+        records = self.consumer.poll(
+            timeout_ms=POLL_TIMEOUT_MS,
+            max_records=MAX_POLL_RECORDS
+        )
+
+        messages = []
+
+        for topic_partition, records_list in records.items():
+
+            for record in records_list:
+
+                kafka_timestamp = None
+
+                if record.timestamp is not None and record.timestamp >= 0:
+
+                    kafka_timestamp = datetime.fromtimestamp(
+                        record.timestamp / 1000,
+                        tz=timezone.utc
+                    )
+
+                messages.append({
+
+                    "key": record.key,
+
+                    "value": record.value,
+
+                    "topic": record.topic,
+
+                    "partition": record.partition,
+
+                    "offset": record.offset,
+
+                    "timestamp": kafka_timestamp
+
+                })
+
+        if messages:
+
+            self.pending_messages.extend(messages)
+
+            self.last_message_time = time.monotonic()
+
+            print(
+                f"\n[KAFKA] Received {len(messages)} messages."
+            )
+
+            print(
+                f"[BUFFER] Pending records: "
+                f"{len(self.pending_messages)}"
+            )
+
+        return len(messages)
+
+    # ========================================================
+    # WRITE ONE PARQUET FILE
+    # ========================================================
+
+    def flush_to_parquet(self):
+
+        if not self.pending_messages:
+
+            return 0
+
+        messages_to_write = list(self.pending_messages)
+
+        print("\n==========================================")
+        print("       BRONZE PARQUET CYCLE")
+        print("==========================================")
+        print(f"Records to write: {len(messages_to_write)}")
+
+        try:
+
+            output_file = self.bronze_sink.write_batch(
+                messages_to_write
+            )
+
+            if output_file is None:
+
+                raise RuntimeError(
+                    "Bronze sink did not produce an output file."
+                )
+
+            # Commit Kafka offsets only after successful storage.
+            self.consumer.commit()
+
+            # Remove only successfully written messages.
+            del self.pending_messages[:len(messages_to_write)]
+
+            print("\n[BRONZE] PARQUET FILE CREATED SUCCESSFULLY")
+
+            print(f"[BRONZE] File: {output_file}")
+
+            print(
+                f"[BRONZE] Records stored: "
+                f"{len(messages_to_write)}"
+            )
+
+            print("[KAFKA] Offsets committed successfully.")
+
+            print("==========================================\n")
+
+            return len(messages_to_write)
+
+        except Exception as error:
+
+            print("\n[BRONZE ERROR] Parquet write failed.")
+
+            print(f"Reason: {error}")
+
+            print(
+                "[RETRY] Records retained in memory. "
+                "Kafka offsets have not been committed."
+            )
+
+            raise
+
+    # ========================================================
+    # CHECK WHETHER CURRENT CYCLE IS COMPLETE
+    # ========================================================
+
+    def check_cycle_completion(self):
+
+        if not self.pending_messages:
+
+            return
+
+        if self.last_message_time is None:
+
+            return
+
+        elapsed = (
+            time.monotonic() - self.last_message_time
+        )
+
+        if elapsed >= PARQUET_CYCLE_SECONDS:
+
+            print(
+                "\n[CYCLE COMPLETE] "
+                "No new Kafka messages received for 5 minutes."
+            )
+
+            self.flush_to_parquet()
+
+    # ========================================================
+    # MAIN CONSUMER LOOP
+    # ========================================================
+
+    def run(self):
+
+        print("[CONSUMER] Waiting for Kafka messages...")
+
+        try:
+
+            while True:
+
+                try:
+
+                    self.receive_messages()
+
+                    self.check_cycle_completion()
+
+                except KafkaError as error:
+
+                    print(f"\n[KAFKA ERROR] {error}")
+
+                    time.sleep(3)
+
+                except Exception as error:
+
+                    print(f"\n[CONSUMER ERROR] {error}")
+
+                    time.sleep(3)
+
+        except KeyboardInterrupt:
+
+            print(
+                "\n[CONSUMER] Stopping Bronze News Consumer..."
+            )
+
+        finally:
+
+            # Flush remaining records before closing.
+            if self.pending_messages:
+
+                print(
+                    "\n[SHUTDOWN] Flushing remaining records..."
+                )
+
+                try:
+
+                    self.flush_to_parquet()
+
+                except Exception as error:
+
+                    print(
+                        "[SHUTDOWN ERROR] "
+                        f"Could not store remaining records: {error}"
+                    )
+
+            self.consumer.close()
+
+            print("[CONSUMER] Kafka consumer closed.")
+
+
+# ============================================================
+# MAIN
+# ============================================================
+
+if __name__ == "__main__":
+
+    consumer = NewsConsumer()
+
+    consumer.run()
