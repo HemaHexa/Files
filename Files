@@ -1,12 +1,138 @@
+Microsoft Windows [Version 10.0.26300.9974]
+(c) Microsoft Corporation. All rights reserved.
 
-(news_venv) C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze>python -c "from producers.news.entity_resolver import extract_company_mentions; print(extract_company_mentions('Reliance Industries announced an investment in India', 'Tata Motors reported quarterly results'))"
+C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze>c:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\news_venv\Scripts\activate.bat
+
+(news_venv) C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze>python -m producers.news.news_producer
+C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\producers\news\news_producer.py:17: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  self.kafka = NewsKafkaPublisher()
+C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\producers\news\news_producer.py:17: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  self.kafka = NewsKafkaPublisher()
+FinTel Indian financial-news producer started.
+Broad RSS queries: 6 | Poll interval: 300s
+
+========== FINTEL INDIA-WIDE NEWS INGESTION ==========
 [NER] Loading local spaCy model: C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\models\en_core_web_sm\en_core_web_sm-3.8.0
-['Reliance Industries', 'India Tata Motors']
+[RSS] Queries: 6 | Retrieved: 182 | Unique URLs: 182 | Financially relevant: 67 | Failed queries: 0 | Fetch+filter: 20.28s
+[NEW ARTICLE] cd8486188ee84decb7e3dfbe1ca1a4d1158e621d02099bcc1f212cb7aef7744e | Topic: raw-news-events | Partition: 2 | Offset: 40
+[NEW ARTICLE] de9cb01fbee816826f5747df5dcbb771f502ab24a01cd1675da75d6272f1751c | Topic: raw-news-events | Partition: 0 | Offset: 37
+[NEW ARTICLE] dd54a3e4affd61253b92765600c220026a9c04e4f77c369564b5b804eb2ea0da | Topic: raw-news-events | Partition: 2 | Offset: 41
+[NEW ARTICLE] 54f1d72fd55b1315578d5ffdfdee890e06e91cadd832e3f927dc04497ed0d4ef | Topic: raw-news-events | Partition: 1 | Offset: 52
+[NEW ARTICLE] 8c6aa16677a823779d9097637c0f8cb32f6b220da30a746346cb02a6dbeffe6f | Topic: raw-news-events | Partition: 1 | Offset: 53
+[NEW ARTICLE] ddb16c344a49d2a83cd7a45c7ed22b829fe15a96750225ff27955aa2f0424178 | Topic: raw-news-events | Partition: 2 | Offset: 42
+[NEW ARTICLE] 39c35e18e398905ff4c2690c75d19d7f05a7c64d79c0c7adedc827bdcecf49c3 | Topic: raw-news-events | Partition: 0 | Offset: 38
+[NEW ARTICLE] 74fc715d19211dedf6dbb24982d49e53093a42030a7cd105fd46c09d21254306 | Topic: raw-news-events | Partition: 2 | Offset: 43
+[NEW ARTICLE] ca3b2eddc85bca8085565e082d01ca2dc088504cc2f7d82028285612c126011c | Topic: raw-news-events | Partition: 1 | Offset: 54
+[NEW ARTICLE] c373f4089faf045aa8321eb414592da0b98e0e48958a0a6beb4c03a938db43a1 | Topic: raw-news-events | Partition: 2 | Offset: 44
+[NEW ARTICLE] 3eaaa8c72baf357c2a1d25564c5e2b2a8949362d8b1776592f1c4787cd53edde | Topic: raw-news-events | Partition: 1 | Offset: 55
+[NEW ARTICLE] 3147ecc1a54e29ef512cdeadbce15325aae0abfac33e47355923a6380b45387d | Topic: raw-news-events | Partition: 0 | Offset: 39
+[NEW ARTICLE] 78cc9b16848ac26654ab8ea0d06491d1d3b775ea446fc7721c7cfb39a88b2dc4 | Topic: raw-news-events | Partition: 1 | Offset: 56
+[NEW ARTICLE] 393a20996f2613be509a1dd13184ea3ff4c87d92fac8d8e1cb6e07d35df0305c | Topic: raw-news-events | Partition: 0 | Offset: 40
+[NEW ARTICLE] ebea6b8bcf3058dd486b6bcf475d94a337c0c5889b9950f4626c6794debaf2d3 | Topic: raw-news-events | Partition: 2 | Offset: 45
+[NEW ARTICLE] 90feb01ecd0d6f44a079431b125476076212fe9062caa6586b12f26759f9eebc | Topic: raw-news-events | Partition: 0 | Offset: 41
+[NEW ARTICLE] 912d1061519038a2764add750eed24dc8afc4dd544f09843038661c81107a3f0 | Topic: raw-news-events | Partition: 0 | Offset: 42
+[NEW ARTICLE] d64b0c7f05c59190cf69eb581cfa8bf191ee287f7ec151c919811f6dbca5d36e | Topic: raw-news-events | Partition: 1 | Offset: 57
+[NEW ARTICLE] 522f6bd0d4fa4f469c5b14623e533ecfe1c8b10a88002af3fcffde0811e67e67 | Topic: raw-news-events | Partition: 2 | Offset: 46
+[NEW ARTICLE] c2947ffb1397c5a5a405349c9a401601db476e3547ab8ff17abe6fa871aaf054 | Topic: raw-news-events | Partition: 1 | Offset: 58
+[NEW ARTICLE] d36fef094b38a658a0f7fe4caa0e30581b515e46ea346bdcf9b7e13ab7c051d9 | Topic: raw-news-events | Partition: 2 | Offset: 47
+[NEW ARTICLE] 4b2f22c8c79bca7973156f12cbd77e216391070e0b8e499afd6a8c4d3b0e8773 | Topic: raw-news-events | Partition: 2 | Offset: 48
+[NEW ARTICLE] f191396f94d94fc2c825109859d80b99258860409cc94563b0bcc3f358055d75 | Topic: raw-news-events | Partition: 1 | Offset: 59
+[NEW ARTICLE] 6c1908257b021868e17838914650aa92e9a978396b2344765f8c49b389d4901d | Topic: raw-news-events | Partition: 0 | Offset: 43
+[NEW ARTICLE] 80d0bc8896e14a9cf15862456d3257b76baeb0caf67486e061749172211bc796 | Topic: raw-news-events | Partition: 1 | Offset: 60
+[NEW ARTICLE] 02dcbc0ef9fa184dc1b65c8f5c761fb85cea0cbe34a3020ca8aefae74a6c7848 | Topic: raw-news-events | Partition: 2 | Offset: 49
+[NEW ARTICLE] 5fffb4bd3d9c4ea0992aaef0803f51cd583840df965595112698b0513e14a6d5 | Topic: raw-news-events | Partition: 0 | Offset: 44
+[NEW ARTICLE] 651f6d612f750ccdc7425dfe7d80a07fc21655de90440f719f4481ab4044b5af | Topic: raw-news-events | Partition: 0 | Offset: 45
+[NEW ARTICLE] a6b805db5d96c7ebae8489d68b85a65b229231c86fc31d41baf5caeae429f2cf | Topic: raw-news-events | Partition: 2 | Offset: 50
+[NEW ARTICLE] 6e401c1e4b971287d2ca7112d79b8f9d162b973f96c970977b5a00b60d100a0b | Topic: raw-news-events | Partition: 1 | Offset: 61
+[NEW ARTICLE] 533a50807613b3197404413ca37b697371e96d743b33b205fbb1d7770cb9e006 | Topic: raw-news-events | Partition: 0 | Offset: 46
+[NEW ARTICLE] 5161db6f88ffb9c66b2cec36f367cda4bbf35c303e29be893222a566af1851d9 | Topic: raw-news-events | Partition: 0 | Offset: 47
+[NEW ARTICLE] 88b96f1eec6aee24e62d6accc61d69cd538a18e61e991afc85e60eb183e12273 | Topic: raw-news-events | Partition: 0 | Offset: 48
+[NEW ARTICLE] aead5b93cd1db2fdbc4aaadd60053387b435d7171e174c2a04cb7a18cfc55df5 | Topic: raw-news-events | Partition: 2 | Offset: 51
+[NEW ARTICLE] d5b582244964e2676d2bf772f2053dc2665db896b370820ac050848c0645bf28 | Topic: raw-news-events | Partition: 0 | Offset: 49
+[NEW ARTICLE] 7e7a77288e2e8367a68ffc24de04c99aa7d9c758f906f32225506d7e2444c21a | Topic: raw-news-events | Partition: 0 | Offset: 50
+[NEW ARTICLE] 1360c1ffac68f5396d2d90d2f728e4b15f3dbc050979f0ded2488380c82dfd00 | Topic: raw-news-events | Partition: 0 | Offset: 51
+[NEW ARTICLE] cd9337ba8b5a6b4fea375d7176032114cdb67f367389698357e5211ac91d54c3 | Topic: raw-news-events | Partition: 1 | Offset: 62
+[NEW ARTICLE] d16c73a18a15b47f92c947ef761c23fe6aedd963493c1e2dd4d175fd41d080df | Topic: raw-news-events | Partition: 2 | Offset: 52
+[NEW ARTICLE] f5eb1a65927e4843620fa049adb9723cf7655ab89807147bd0b4ade250f39e2f | Topic: raw-news-events | Partition: 1 | Offset: 63
+[NEW ARTICLE] a13b5dbc17f5c4bb5c7d9fbdf8cb3c1d570c8133173c24a07b05380427862a7c | Topic: raw-news-events | Partition: 1 | Offset: 64
+[NEW ARTICLE] fd7e5f071c6a5c89790d81ef4357ed61db444a2b3f0e1478a4949e4eb85374d4 | Topic: raw-news-events | Partition: 0 | Offset: 52
+[NEW ARTICLE] cf8642d268151eafe24a520ecc3615928345f7e45b1143bb0efb96a3595a06e8 | Topic: raw-news-events | Partition: 2 | Offset: 53
+[NEW ARTICLE] 8460b9b33b747dfb431192c668790b757b892b8a0d11211da33e8d602eb4f102 | Topic: raw-news-events | Partition: 1 | Offset: 65
+[NEW ARTICLE] bfe393aecaaf4905f2b3f390744f6127b70c883b7d627624243198f27de4b7dd | Topic: raw-news-events | Partition: 2 | Offset: 54
+[NEW ARTICLE] 21ad98fac4602cfc34e8d4622601c6d2ffaa314ef51d3864a6edbfbc6125fce1 | Topic: raw-news-events | Partition: 2 | Offset: 55
+[NEW ARTICLE] e721d4bce08beb5365ea26ed4dbc1d055774a34591c36b12015a10c7765db462 | Topic: raw-news-events | Partition: 0 | Offset: 53
+[NEW ARTICLE] 5a2e91b20bb0e72526306a4a4ca33b8a0e1632e6d7e483da2a030f397fa0e983 | Topic: raw-news-events | Partition: 2 | Offset: 56
+[NEW ARTICLE] 61a1fe797ef8bc003934e412d3b5c96aaee1d6d8ae8eff691ccc463fbeb1b9f9 | Topic: raw-news-events | Partition: 1 | Offset: 66
+[NEW ARTICLE] 7ce9d59eb859157a7bd14186b4820d7feec841990527927304ae3e7a87eaa3c4 | Topic: raw-news-events | Partition: 0 | Offset: 54
+[NEW ARTICLE] fcbb5ac94e3246fc8d63ac3899de92fcdede6ee2d5bb65e49b0682396d60e6ed | Topic: raw-news-events | Partition: 1 | Offset: 67
+[NEW ARTICLE] e642a22c7500e4726a3b0022ad42a7372dbfd857a5a61023759169a121cec5d6 | Topic: raw-news-events | Partition: 2 | Offset: 57
+[NEW ARTICLE] 18940b3be2174bab16955a6b250d9970571017ab18e95b2d50e186db7ec08de6 | Topic: raw-news-events | Partition: 2 | Offset: 58
+[NEW ARTICLE] 8bd0d95ad0eff4517dec7ae5b67c5a8caa794ed509189fcbd9cc753de248f83e | Topic: raw-news-events | Partition: 2 | Offset: 59
+[NEW ARTICLE] e708db0663cbcaaaedf16ab35528044662e60a56be5cce5fd4d0d8f190f679f2 | Topic: raw-news-events | Partition: 0 | Offset: 55
+[NEW ARTICLE] 9e6d7ea1a8409db1914011aca6c7fdb971b709db5577ce5ea0103c3f88065edf | Topic: raw-news-events | Partition: 1 | Offset: 68
+[NEW ARTICLE] 1927e76465d064ecc4dd67ec3161864330797822db39510fb92bb00449f17101 | Topic: raw-news-events | Partition: 1 | Offset: 69
+[NEW ARTICLE] 7edda276b3118da77d860f77174b942cbe960d63a85bfa41f91dd4d7d4b38b24 | Topic: raw-news-events | Partition: 2 | Offset: 60
+[NEW ARTICLE] 85896f5a3d13d42f38905ce634781655940c5b20df5eacd04825fade08e2ee9c | Topic: raw-news-events | Partition: 2 | Offset: 61
+[NEW ARTICLE] c9898533e7cef4b0c240716ec95f4ff151489eaac657074be25f8a43e76764f1 | Topic: raw-news-events | Partition: 1 | Offset: 70
+[NEW ARTICLE] 67246c922647cc841149383cec7ecd6cb4db3b18fa7dc015165caaafacbf1dc9 | Topic: raw-news-events | Partition: 0 | Offset: 56
+[NEW ARTICLE] da2a9554cc8961ce86aacb653eed8cf395afa9dc676756faca24d8387f8b612e | Topic: raw-news-events | Partition: 0 | Offset: 57
+[NEW ARTICLE] 16d5f2da859658e5b566a2555ffafc2f0d371215fc6a8f6c73a9318f94abdc83 | Topic: raw-news-events | Partition: 0 | Offset: 58
+[NEW ARTICLE] ce75bb2b8deada2ff1bb597761102fedc3857345fd16321929c9added8e27b4c | Topic: raw-news-events | Partition: 0 | Offset: 59
+[NEW ARTICLE] a6c5f79d7bbc743653d22ccde5dfd337631a099dd6c6f7936f3a978b6313d0c5 | Topic: raw-news-events | Partition: 1 | Offset: 71
+[NEW ARTICLE] fd686189729b0a16131ef92aa3e6901576df5caad191603d289df5922b45cd3d | Topic: raw-news-events | Partition: 2 | Offset: 62
+[NEW ARTICLE] 366519a015b90aa126949cf63d16584830cf084ce808fe64a86c256fe0f7da9f | Topic: raw-news-events | Partition: 0 | Offset: 60
 
-(news_venv) C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze>python -c "from producers.news.rss_fetcher import fetch_indian_financial_news; a=fetch_indian_financial_news(); print('Accepted articles:',len(a)); print(a[:2])"
-[NER] Loading local spaCy model: C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\models\en_core_web_sm\en_core_web_sm-3.8.0
-[RSS] Queries: 6 | Retrieved: 290 | Unique URLs: 289 | Financially relevant: 95 | Failed queries: 0 | Fetch+filter: 15.81s
-Accepted articles: 95
-[{'title': 'SEBI Strengthens Business Continuity and Disaster Recovery Framework for MIIs - TaxGuru', 'title_detail': {'type': 'text/plain', 'language': None, 'base': '', 'value': 'SEBI Strengthens Business Continuity and Disaster Recovery Framework for MIIs - TaxGuru'}, 'links': [{'rel': 'alternate', 'type': 'text/html', 'href': 'https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnU4QkxSLWtDLXVQT0xvTEw1TnVlTGpXdXpJY2t1Z0xncVdFMmJxWTJSUDNqcE8yYU1YUXZNbkQzR09HR0xrdzJpMFRpVUloa0lWd0ljX2pxQ0JnS2tlRXlLaGl2SEs0Q3k3REw3bnBDMGNyQXVpMEN6SExBX0t3U1J1aE9sZFdPYVdqbzRCZlgyNFNhQzA4bXptc1FPTzA?oc=5'}], 'link': 'https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnU4QkxSLWtDLXVQT0xvTEw1TnVlTGpXdXpJY2t1Z0xncVdFMmJxWTJSUDNqcE8yYU1YUXZNbkQzR09HR0xrdzJpMFRpVUloa0lWd0ljX2pxQ0JnS2tlRXlLaGl2SEs0Q3k3REw3bnBDMGNyQXVpMEN6SExBX0t3U1J1aE9sZFdPYVdqbzRCZlgyNFNhQzA4bXptc1FPTzA?oc=5', 'id': 'CBMinwFBVV95cUxNVnU4QkxSLWtDLXVQT0xvTEw1TnVlTGpXdXpJY2t1Z0xncVdFMmJxWTJSUDNqcE8yYU1YUXZNbkQzR09HR0xrdzJpMFRpVUloa0lWd0ljX2pxQ0JnS2tlRXlLaGl2SEs0Q3k3REw3bnBDMGNyQXVpMEN6SExBX0t3U1J1aE9sZFdPYVdqbzRCZlgyNFNhQzA4bXptc1FPTzA', 'guidislink': False, 'published': 'Thu, 03 Dec 2026 13:45:20 GMT', 'published_parsed': time.struct_time(tm_year=2026, tm_mon=12, tm_mday=3, tm_hour=13, tm_min=45, tm_sec=20, tm_wday=3, tm_yday=337, tm_isdst=0), 'summary': '<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnU4QkxSLWtDLXVQT0xvTEw1TnVlTGpXdXpJY2t1Z0xncVdFMmJxWTJSUDNqcE8yYU1YUXZNbkQzR09HR0xrdzJpMFRpVUloa0lWd0ljX2pxQ0JnS2tlRXlLaGl2SEs0Q3k3REw3bnBDMGNyQXVpMEN6SExBX0t3U1J1aE9sZFdPYVdqbzRCZlgyNFNhQzA4bXptc1FPTzA?oc=5" target="_blank">SEBI Strengthens Business Continuity and Disaster Recovery Framework for MIIs</a>&nbsp;&nbsp;<font color="#6f6f6f">TaxGuru</font>', 'summary_detail': {'type': 'text/html', 'language': None, 'base': '', 'value': '<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnU4QkxSLWtDLXVQT0xvTEw1TnVlTGpXdXpJY2t1Z0xncVdFMmJxWTJSUDNqcE8yYU1YUXZNbkQzR09HR0xrdzJpMFRpVUloa0lWd0ljX2pxQ0JnS2tlRXlLaGl2SEs0Q3k3REw3bnBDMGNyQXVpMEN6SExBX0t3U1J1aE9sZFdPYVdqbzRCZlgyNFNhQzA4bXptc1FPTzA?oc=5" target="_blank">SEBI Strengthens Business Continuity and Disaster Recovery Framework for MIIs</a>&nbsp;&nbsp;<font color="#6f6f6f">TaxGuru</font>'}, 'source': {'href': 'https://taxguru.in', 'title': 'TaxGuru'}, 'retrieved_via': 'Google News RSS', 'publisher': 'TaxGuru', 'company_symbol': None, 'company_name': None, 'company_mentions': ['Strengthens Business Continuity', 'MIIs - TaxGuru', 'href="https://news.google.com'], 'search_query': 'India corporate governance SEBI RBI regulation business finance', 'published_at': '2026-12-03T13:45:20+00:00', 'filter_result': {'category': 'regulatory_legal', 'score': 5, 'reason': 'Meaningful financial news signals identified'}}, {'title': 'Travelstack Tech Share Price Today, Travelstack Tech Stock Price Live NSE/BSE Updates | The Economic Times - The Economic Times', 'title_detail': {'type': 'text/plain', 'language': None, 'base': '', 'value': 'Travelstack Tech Share Price Today, Travelstack Tech Stock Price Live NSE/BSE Updates | The Economic Times - The Economic Times'}, 'links': [{'rel': 'alternate', 'type': 'text/html', 'href': 'https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3VFanZtc1lPVmN5YTZuaHJCWWtkTFJBV2U0bHVYUmp3WmItblp2Mjd6UGZPUGVpSzRxaTNaVEduLVZkbkpPMnY1WTBrTWM4djBLTlBKa1hRbXFOdzJGcFJQODkxMl85YlBfaElmcnI5R0ZtV2otZmZ5QXp4emZEYTViRFBHU00ycnVndi1NSQ?oc=5'}], 'link': 'https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3VFanZtc1lPVmN5YTZuaHJCWWtkTFJBV2U0bHVYUmp3WmItblp2Mjd6UGZPUGVpSzRxaTNaVEduLVZkbkpPMnY1WTBrTWM4djBLTlBKa1hRbXFOdzJGcFJQODkxMl85YlBfaElmcnI5R0ZtV2otZmZ5QXp4emZEYTViRFBHU00ycnVndi1NSQ?oc=5', 'id': 'CBMijwFBVV95cUxNV3VFanZtc1lPVmN5YTZuaHJCWWtkTFJBV2U0bHVYUmp3WmItblp2Mjd6UGZPUGVpSzRxaTNaVEduLVZkbkpPMnY1WTBrTWM4djBLTlBKa1hRbXFOdzJGcFJQODkxMl85YlBfaElmcnI5R0ZtV2otZmZ5QXp4emZEYTViRFBHU00ycnVndi1NSQ', 'guidislink': False, 'published': 'Thu, 03 Dec 2026 08:00:36 GMT', 'published_parsed': time.struct_time(tm_year=2026, tm_mon=12, tm_mday=3, tm_hour=8, tm_min=0, tm_sec=36, tm_wday=3, tm_yday=337, tm_isdst=0), 'summary': '<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3VFanZtc1lPVmN5YTZuaHJCWWtkTFJBV2U0bHVYUmp3WmItblp2Mjd6UGZPUGVpSzRxaTNaVEduLVZkbkpPMnY1WTBrTWM4djBLTlBKa1hRbXFOdzJGcFJQODkxMl85YlBfaElmcnI5R0ZtV2otZmZ5QXp4emZEYTViRFBHU00ycnVndi1NSQ?oc=5" target="_blank">Travelstack Tech Share Price Today, Travelstack Tech Stock Price Live NSE/BSE Updates | The Economic Times</a>&nbsp;&nbsp;<font color="#6f6f6f">The Economic Times</font>', 'summary_detail': {'type': 'text/html', 'language': None, 'base': '', 'value': '<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3VFanZtc1lPVmN5YTZuaHJCWWtkTFJBV2U0bHVYUmp3WmItblp2Mjd6UGZPUGVpSzRxaTNaVEduLVZkbkpPMnY1WTBrTWM4djBLTlBKa1hRbXFOdzJGcFJQODkxMl85YlBfaElmcnI5R0ZtV2otZmZ5QXp4emZEYTViRFBHU00ycnVndi1NSQ?oc=5" target="_blank">Travelstack Tech Share Price Today, Travelstack Tech Stock Price Live NSE/BSE Updates | The Economic Times</a>&nbsp;&nbsp;<font color="#6f6f6f">The Economic Times</font>'}, 'source': {'href': 'https://economictimes.indiatimes.com', 'title': 'The Economic Times'}, 'retrieved_via': 'Google News RSS', 'publisher': 'The Economic Times', 'company_symbol': None, 'company_name': None, 'company_mentions': ['Travelstack Tech Share', 'Travelstack Tech Stock', 'The Economic Times - The Economic Times'], 'search_query': 'India stock market NSE BSE corporate results quarterly earnings', 'published_at': '2026-12-03T08:00:36+00:00', 'filter_result': {'category': 'stock_market_commentary', 'score': 3, 'reason': 'Meaningful financial news signals identified'}}]
+========== FINTEL NEWS METRICS ==========
+kafka_published: 67
+Uptime: 22.50s
+=========================================
 
-(news_venv) C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze>
+[CYCLE SUMMARY] Relevant articles: 67 | Published/buffered: 67 | Already seen: 0 | Duration: 22.50s
+[NEXT CYCLE] Waiting 300s
+
+
+Microsoft Windows [Version 10.0.26300.9974]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze>c:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\news_venv\Scripts\activate.bat
+
+(news_venv) C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze>python -m consumers.news.news_consumer
+C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\consumers\news\news_consumer.py:26: DeprecationWarning: key_deserializer does not implement kafka.serializer.Deserializer
+  self.consumer = KafkaConsumer(
+C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\consumers\news\news_consumer.py:26: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+  self.consumer = KafkaConsumer(
+
+==========================================
+       FINTEL BRONZE NEWS CONSUMER
+==========================================
+Kafka topic   : raw-news-events
+Bootstrap     : localhost:9092
+Consumer group: fintel-bronze-news-consumer
+Auto commit   : Disabled
+==========================================
+
+[CONSUMER] Waiting for Kafka messages...
+
+[KAFKA] Received 67 messages.
+
+========== BRONZE WRITE SUCCESS ==========
+Records written : 67
+File            : C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\shared_data\bronze\new_news_update\news_20261203T174133963393Z_75ba0576.parquet
+Format          : Parquet
+Compression     : Snappy
+
+Bronze schema:
+kafka_key       string
+raw_json        string
+topic           string
+partition       int32
+offset          int64
+kafka_ts        timestamp[ms, tz=UTC]
+===========================================
+
+
+[KAFKA] Successfully committed offsets for 67 messages.
+[BRONZE] Stored at: C:\Users\2000209446\Downloads\fingit_news_bronze\fingit_news_bronze\shared_data\bronze\new_news_update\news_20261203T174133963393Z_75ba0576.parquet
+
+
+
