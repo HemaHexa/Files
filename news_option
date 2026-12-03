@@ -1,0 +1,939 @@
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3354
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3355
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3356
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3357
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3358
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3359
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3360
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3361
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3362
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3363
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3364
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3365
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3366
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3367
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3368
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3369
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3370
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3371
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3372
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3373
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3374
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3375
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3376
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3377
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3378
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3379
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3380
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3381
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3382
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3383
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3384
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3385
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3386
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3387
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3388
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3389
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3390
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3391
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3392
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3393
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3394
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3395
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3396
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3397
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3398
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3399
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3400
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3401
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3402
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3403
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3404
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3405
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+==========================================================================================
+                 FINTEL NEWS INGESTION CYCLE
+==========================================================================================
+
+[TIMER START] Buffer Replay
+
+========== BUFFER REPLAY ==========
+No pending articles.
+[TIMER END] Buffer Replay | Duration: 0.001s | Status: success
+
+[TIMER START] RSS News Search
+
+MODE: INCREMENTAL SEARCH
+
+
+
+####################################################################################################
+                 FINTEL INCREMENTAL NEWS SEARCH
+####################################################################################################
+
+COMPANY 1/13: RELIANCE
+RSS candidates retrieved: 34
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 2/13: TCS
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 3/13: INFY
+RSS candidates retrieved: 26
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 4/13: HDFCBANK
+RSS candidates retrieved: 49
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 5/13: ICICIBANK
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 6/13: TATASTEEL
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 7/13: SBIN
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 8/13: ITC
+RSS candidates retrieved: 67
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 9/13: SUNPHARMA
+RSS candidates retrieved: 33
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 10/13: BHARTIARTL
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 11/13: ADANIENT
+RSS candidates retrieved: 36
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 12/13: COALINDIA
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 13/13: BAJFINANCE
+RSS candidates retrieved: 35
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+
+
+####################################################################################################
+                 INCREMENTAL SEARCH SUMMARY
+####################################################################################################
+Companies Configured : 13
+Successful Searches  : 13
+New Valid Articles   : 0
+####################################################################################################
+[TIMER END] RSS News Search | Duration: 32.834s | Status: success
+
+========== SEARCH RESULTS ==========
+Articles selected: 0
+Successful companies: 13
+
+[TIMER START] Article Processing and Publishing
+[NO NEW NEWS] RELIANCE | Checkpoint updated.
+[NO NEW NEWS] TCS | Checkpoint updated.
+[NO NEW NEWS] INFY | Checkpoint updated.
+[NO NEW NEWS] HDFCBANK | Checkpoint updated.
+[NO NEW NEWS] ICICIBANK | Checkpoint updated.
+[NO NEW NEWS] TATASTEEL | Checkpoint updated.
+[NO NEW NEWS] SBIN | Checkpoint updated.
+[NO NEW NEWS] ITC | Checkpoint updated.
+[NO NEW NEWS] SUNPHARMA | Checkpoint updated.
+[NO NEW NEWS] BHARTIARTL | Checkpoint updated.
+[NO NEW NEWS] ADANIENT | Checkpoint updated.
+[NO NEW NEWS] COALINDIA | Checkpoint updated.
+[NO NEW NEWS] BAJFINANCE | Checkpoint updated.
+[TIMER END] Article Processing and Publishing | Duration: 0.398s | Status: success
+
+[TIMER START] State Summary and Metrics Reporting
+
+========== FINTEL NEWS STATE ==========
+Companies with checkpoints : 13
+Companies with latest news : 13
+
+Latest stored news:
+RELIANCE: Reliance Industries receives ₹1.40 crore GST penalty in Jamnagar - scanx.trade
+TCS: Tata Consultancy Services (NSE: TCS) Price Target 2026: Consensus, Q2 FY27 Drivers and Risks - Kalkine India
+INFY: Infosys Q4 FY26 Results: Audited Financials, Net Profit ₹8,509 Crore, Revenue ₹46,402 Crore - scanx.trade
+HDFCBANK: News18 concludes four-city Rising Bharat Summit in partnership with HDFC Bank - BMI
+ICICIBANK: ICICI Bank, Kotak Favoured For Lower LDRs As Deposit Costs Rise, Says Goldman Sachs | Check Target Prices - NDTV Profit
+TATASTEEL: Tata Steel Share Price Target at Rs 180: Axis Securities - TopNews
+SBIN: ICICI Bank, RIL, SBI: Jefferies Names 10 Stocks To Buy As India Defies A 20-Year Earnings Trend - NDTV Profit
+ITC: Frontline Corporation Ltd inks logistics agreement with ITC Ltd - EquityBulls
+SUNPHARMA: Sun Pharmaceutical Industries Limited lifts EBITDA margin to 30.3% - Multibagg AI
+BHARTIARTL: Bharti Airtel pays ₹2.2 lakh penalty to DoT Karnataka over verification norms - scanx.trade
+ADANIENT: Adani Enterprises Unit AAHL Secures ₹2,790 Crore As Total Fundraising Reaches USD 1.35 Billion - Sahi
+COALINDIA: BEML Share Surges to a Fresh 52-Week High of ₹2,444 After Securing ₹320 Crore Order From Coal India - Kotak Neo
+BAJFINANCE: Bajaj Finance approves $5 billion Euro MTN programme for offshore debt - scanx.trade
+=======================================
+
+[TIMER END] State Summary and Metrics Reporting | Duration: 0.046s | Status: success
+
+========== FINTEL NEWS METRICS ==========
+Uptime: 7054.88s
+=========================================
+
+
+========== INGESTION CYCLE COMPLETED ==========
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3406
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3407
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3408
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3409
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3410
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3411
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3412
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3413
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3414
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3415
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3416
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3417
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3418
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3419
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3420
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3421
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3422
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3423
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3424
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3425
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3426
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3427
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3428
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3429
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3430
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3431
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3432
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3433
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3434
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3435
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3436
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3437
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3438
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3439
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3440
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3441
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3442
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3443
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3444
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3445
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3446
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3447
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3448
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3449
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3450
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3451
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3452
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3453
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3454
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3455
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3456
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3457
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3458
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3459
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3460
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3461
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3462
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3463
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3464
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3465
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3466
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3467
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3468
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3469
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3470
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+==========================================================================================
+                 FINTEL NEWS INGESTION CYCLE
+==========================================================================================
+
+[TIMER START] Buffer Replay
+
+========== BUFFER REPLAY ==========
+No pending articles.
+[TIMER END] Buffer Replay | Duration: 0.002s | Status: success
+
+[TIMER START] RSS News Search
+
+MODE: INCREMENTAL SEARCH
+
+
+
+####################################################################################################
+                 FINTEL INCREMENTAL NEWS SEARCH
+####################################################################################################
+
+COMPANY 1/13: RELIANCE
+[FETCH FAILED] RELIANCE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Reliance+Industries%22%29+%28earnings+OR+revenue+OR+profit+OR+%22financial+results%22+OR+acquisition+OR+contract+OR+expansion+OR+investment+OR+dividend+OR+fundraising+OR+regulatory+OR+order+OR+partnership+OR+merger+OR+debt+OR+%22market+share%22+OR+analyst+OR+brokerage+OR+%22target+price%22+OR+%22shares+rise%22+OR+%22shares+fall%22%29+after%3A2026-12-02&hl=en-IN&gl=IN&ceid=IN%3Aen
+
+COMPANY 2/13: TCS
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 3/13: INFY
+RSS candidates retrieved: 27
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 4/13: HDFCBANK
+RSS candidates retrieved: 49
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 5/13: ICICIBANK
+RSS candidates retrieved: 39
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 6/13: TATASTEEL
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 7/13: SBIN
+[FETCH FAILED] SBIN: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22State+Bank+of+India%22%29+%28earnings+OR+revenue+OR+profit+OR+%22financial+results%22+OR+acquisition+OR+contract+OR+expansion+OR+investment+OR+dividend+OR+fundraising+OR+regulatory+OR+order+OR+partnership+OR+merger+OR+debt+OR+%22market+share%22+OR+analyst+OR+brokerage+OR+%22target+price%22+OR+%22shares+rise%22+OR+%22shares+fall%22%29+after%3A2026-12-02&hl=en-IN&gl=IN&ceid=IN%3Aen
+
+COMPANY 8/13: ITC
+RSS candidates retrieved: 21
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 9/13: SUNPHARMA
+RSS candidates retrieved: 33
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 10/13: BHARTIARTL
+RSS candidates retrieved: 44
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 11/13: ADANIENT
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 12/13: COALINDIA
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 13/13: BAJFINANCE
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+
+
+####################################################################################################
+                 INCREMENTAL SEARCH SUMMARY
+####################################################################################################
+Companies Configured : 13
+Successful Searches  : 11
+New Valid Articles   : 0
+####################################################################################################
+[TIMER END] RSS News Search | Duration: 29.345s | Status: success
+
+========== SEARCH RESULTS ==========
+Articles selected: 0
+Successful companies: 11
+
+[TIMER START] Article Processing and Publishing
+[NO NEW NEWS] TCS | Checkpoint updated.
+[NO NEW NEWS] INFY | Checkpoint updated.
+[NO NEW NEWS] HDFCBANK | Checkpoint updated.
+[NO NEW NEWS] ICICIBANK | Checkpoint updated.
+[NO NEW NEWS] TATASTEEL | Checkpoint updated.
+[NO NEW NEWS] ITC | Checkpoint updated.
+[NO NEW NEWS] SUNPHARMA | Checkpoint updated.
+[NO NEW NEWS] BHARTIARTL | Checkpoint updated.
+[NO NEW NEWS] ADANIENT | Checkpoint updated.
+[NO NEW NEWS] COALINDIA | Checkpoint updated.
+[NO NEW NEWS] BAJFINANCE | Checkpoint updated.
+[TIMER END] Article Processing and Publishing | Duration: 0.867s | Status: success
+
+[TIMER START] State Summary and Metrics Reporting
+
+========== FINTEL NEWS STATE ==========
+Companies with checkpoints : 13
+Companies with latest news : 13
+
+Latest stored news:
+RELIANCE: Reliance Industries receives ₹1.40 crore GST penalty in Jamnagar - scanx.trade
+TCS: Tata Consultancy Services (NSE: TCS) Price Target 2026: Consensus, Q2 FY27 Drivers and Risks - Kalkine India
+INFY: Infosys Q4 FY26 Results: Audited Financials, Net Profit ₹8,509 Crore, Revenue ₹46,402 Crore - scanx.trade
+HDFCBANK: News18 concludes four-city Rising Bharat Summit in partnership with HDFC Bank - BMI
+ICICIBANK: ICICI Bank, Kotak Favoured For Lower LDRs As Deposit Costs Rise, Says Goldman Sachs | Check Target Prices - NDTV Profit
+TATASTEEL: Tata Steel Share Price Target at Rs 180: Axis Securities - TopNews
+SBIN: ICICI Bank, RIL, SBI: Jefferies Names 10 Stocks To Buy As India Defies A 20-Year Earnings Trend - NDTV Profit
+ITC: Frontline Corporation Ltd inks logistics agreement with ITC Ltd - EquityBulls
+SUNPHARMA: Sun Pharmaceutical Industries Limited lifts EBITDA margin to 30.3% - Multibagg AI
+BHARTIARTL: Bharti Airtel pays ₹2.2 lakh penalty to DoT Karnataka over verification norms - scanx.trade
+ADANIENT: Adani Enterprises Unit AAHL Secures ₹2,790 Crore As Total Fundraising Reaches USD 1.35 Billion - Sahi
+COALINDIA: BEML Share Surges to a Fresh 52-Week High of ₹2,444 After Securing ₹320 Crore Order From Coal India - Kotak Neo
+BAJFINANCE: Bajaj Finance approves $5 billion Euro MTN programme for offshore debt - scanx.trade
+=======================================
+
+[TIMER END] State Summary and Metrics Reporting | Duration: 0.247s | Status: success
+
+========== FINTEL NEWS METRICS ==========
+Uptime: 7386.41s
+=========================================
+
+
+========== INGESTION CYCLE COMPLETED ==========
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3471
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3472
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3473
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3474
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3475
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3476
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3477
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3478
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3479
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3480
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3481
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3482
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3483
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3484
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3485
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3486
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3487
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3488
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3489
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3490
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3491
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3492
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3493
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3494
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3495
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3496
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3497
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3498
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3499
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3500
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3501
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3502
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3503
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3504
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3505
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3506
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3507
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3508
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3509
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3510
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3511
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3512
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3513
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3514
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3515
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3516
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3517
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3518
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3519
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3520
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3521
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3522
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3523
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3524
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3525
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3526
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3527
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3528
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3529
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3530
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3531
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3532
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3533
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3534
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3535
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+==========================================================================================
+                 FINTEL NEWS INGESTION CYCLE
+==========================================================================================
+
+[TIMER START] Buffer Replay
+
+========== BUFFER REPLAY ==========
+No pending articles.
+[TIMER END] Buffer Replay | Duration: 0.066s | Status: success
+
+[TIMER START] RSS News Search
+
+MODE: INCREMENTAL SEARCH
+
+
+
+####################################################################################################
+                 FINTEL INCREMENTAL NEWS SEARCH
+####################################################################################################
+
+COMPANY 1/13: RELIANCE
+[FETCH FAILED] RELIANCE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Reliance+Industries%22%29+%28earnings+OR+revenue+OR+profit+OR+%22financial+results%22+OR+acquisition+OR+contract+OR+expansion+OR+investment+OR+dividend+OR+fundraising+OR+regulatory+OR+order+OR+partnership+OR+merger+OR+debt+OR+%22market+share%22+OR+analyst+OR+brokerage+OR+%22target+price%22+OR+%22shares+rise%22+OR+%22shares+fall%22%29+after%3A2026-12-02&hl=en-IN&gl=IN&ceid=IN%3Aen
+
+COMPANY 2/13: TCS
+RSS candidates retrieved: 30
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 3/13: INFY
+RSS candidates retrieved: 27
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 4/13: HDFCBANK
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 5/13: ICICIBANK
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 6/13: TATASTEEL
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 7/13: SBIN
+RSS candidates retrieved: 32
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 8/13: ITC
+RSS candidates retrieved: 20
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 9/13: SUNPHARMA
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 10/13: BHARTIARTL
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 11/13: ADANIENT
+RSS candidates retrieved: 34
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 12/13: COALINDIA
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 13/13: BAJFINANCE
+[FETCH FAILED] BAJFINANCE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Bajaj+Finance%22%29+%28earnings+OR+revenue+OR+profit+OR+%22financial+results%22+OR+acquisition+OR+contract+OR+expansion+OR+investment+OR+dividend+OR+fundraising+OR+regulatory+OR+order+OR+partnership+OR+merger+OR+debt+OR+%22market+share%22+OR+analyst+OR+brokerage+OR+%22target+price%22+OR+%22shares+rise%22+OR+%22shares+fall%22%29+after%3A2026-12-02&hl=en-IN&gl=IN&ceid=IN%3Aen
+
+
+
+####################################################################################################
+                 INCREMENTAL SEARCH SUMMARY
+####################################################################################################
+Companies Configured : 13
+Successful Searches  : 11
+New Valid Articles   : 0
+####################################################################################################
+[TIMER END] RSS News Search | Duration: 32.239s | Status: success
+
+========== SEARCH RESULTS ==========
+Articles selected: 0
+Successful companies: 11
+
+[TIMER START] Article Processing and Publishing
+[NO NEW NEWS] TCS | Checkpoint updated.
+[NO NEW NEWS] INFY | Checkpoint updated.
+[NO NEW NEWS] HDFCBANK | Checkpoint updated.
+[NO NEW NEWS] ICICIBANK | Checkpoint updated.
+[NO NEW NEWS] TATASTEEL | Checkpoint updated.
+[NO NEW NEWS] SBIN | Checkpoint updated.
+[NO NEW NEWS] ITC | Checkpoint updated.
+[NO NEW NEWS] SUNPHARMA | Checkpoint updated.
+[NO NEW NEWS] BHARTIARTL | Checkpoint updated.
+[NO NEW NEWS] ADANIENT | Checkpoint updated.
+[NO NEW NEWS] COALINDIA | Checkpoint updated.
+[TIMER END] Article Processing and Publishing | Duration: 0.349s | Status: success
+
+[TIMER START] State Summary and Metrics Reporting
+
+========== FINTEL NEWS STATE ==========
+Companies with checkpoints : 13
+Companies with latest news : 13
+
+Latest stored news:
+RELIANCE: Reliance Industries receives ₹1.40 crore GST penalty in Jamnagar - scanx.trade
+TCS: Tata Consultancy Services (NSE: TCS) Price Target 2026: Consensus, Q2 FY27 Drivers and Risks - Kalkine India
+INFY: Infosys Q4 FY26 Results: Audited Financials, Net Profit ₹8,509 Crore, Revenue ₹46,402 Crore - scanx.trade
+HDFCBANK: News18 concludes four-city Rising Bharat Summit in partnership with HDFC Bank - BMI
+ICICIBANK: ICICI Bank, Kotak Favoured For Lower LDRs As Deposit Costs Rise, Says Goldman Sachs | Check Target Prices - NDTV Profit
+TATASTEEL: Tata Steel Share Price Target at Rs 180: Axis Securities - TopNews
+SBIN: ICICI Bank, RIL, SBI: Jefferies Names 10 Stocks To Buy As India Defies A 20-Year Earnings Trend - NDTV Profit
+ITC: Frontline Corporation Ltd inks logistics agreement with ITC Ltd - EquityBulls
+SUNPHARMA: Sun Pharmaceutical Industries Limited lifts EBITDA margin to 30.3% - Multibagg AI
+BHARTIARTL: Bharti Airtel pays ₹2.2 lakh penalty to DoT Karnataka over verification norms - scanx.trade
+ADANIENT: Adani Enterprises Unit AAHL Secures ₹2,790 Crore As Total Fundraising Reaches USD 1.35 Billion - Sahi
+COALINDIA: BEML Share Surges to a Fresh 52-Week High of ₹2,444 After Securing ₹320 Crore Order From Coal India - Kotak Neo
+BAJFINANCE: Bajaj Finance approves $5 billion Euro MTN programme for offshore debt - scanx.trade
+=======================================
+
+[TIMER END] State Summary and Metrics Reporting | Duration: 0.032s | Status: success
+
+========== FINTEL NEWS METRICS ==========
+Uptime: 7719.16s
+=========================================
+
+
+========== INGESTION CYCLE COMPLETED ==========
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3536
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3537
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3538
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3539
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3540
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3541
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3542
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3543
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3544
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3545
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3546
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3547
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3548
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3549
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3550
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3551
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3552
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3553
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3554
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3555
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3556
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3557
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3558
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3559
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3560
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3561
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3562
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3563
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3564
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3565
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3566
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3567
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3568
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3569
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3570
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3571
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3572
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3573
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3574
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3575
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3576
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3577
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3578
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3579
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3580
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3581
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3582
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3583
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3584
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3585
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3586
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3587
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3588
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3589
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3590
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3591
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3592
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3593
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3594
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3595
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3596
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3597
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3598
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3599
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3600
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+==========================================================================================
+                 FINTEL NEWS INGESTION CYCLE
+==========================================================================================
+
+[TIMER START] Buffer Replay
+
+========== BUFFER REPLAY ==========
+No pending articles.
+[TIMER END] Buffer Replay | Duration: 0.002s | Status: success
+
+[TIMER START] RSS News Search
+
+MODE: INCREMENTAL SEARCH
+
+
+
+####################################################################################################
+                 FINTEL INCREMENTAL NEWS SEARCH
+####################################################################################################
+
+COMPANY 1/13: RELIANCE
+[FETCH FAILED] RELIANCE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Reliance+Industries%22%29+%28earnings+OR+revenue+OR+profit+OR+%22financial+results%22+OR+acquisition+OR+contract+OR+expansion+OR+investment+OR+dividend+OR+fundraising+OR+regulatory+OR+order+OR+partnership+OR+merger+OR+debt+OR+%22market+share%22+OR+analyst+OR+brokerage+OR+%22target+price%22+OR+%22shares+rise%22+OR+%22shares+fall%22%29+after%3A2026-12-02&hl=en-IN&gl=IN&ceid=IN%3Aen
+
+COMPANY 2/13: TCS
+RSS candidates retrieved: 30
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 3/13: INFY
+[FETCH FAILED] INFY: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Infosys%22%29+%28earnings+OR+revenue+OR+profit+OR+%22financial+results%22+OR+acquisition+OR+contract+OR+expansion+OR+investment+OR+dividend+OR+fundraising+OR+regulatory+OR+order+OR+partnership+OR+merger+OR+debt+OR+%22market+share%22+OR+analyst+OR+brokerage+OR+%22target+price%22+OR+%22shares+rise%22+OR+%22shares+fall%22%29+after%3A2026-12-02&hl=en-IN&gl=IN&ceid=IN%3Aen
+
+COMPANY 4/13: HDFCBANK
+RSS candidates retrieved: 49
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 5/13: ICICIBANK
+RSS candidates retrieved: 39
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 6/13: TATASTEEL
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 7/13: SBIN
+RSS candidates retrieved: 32
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 8/13: ITC
+RSS candidates retrieved: 19
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 9/13: SUNPHARMA
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 10/13: BHARTIARTL
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 11/13: ADANIENT
+RSS candidates retrieved: 34
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 12/13: COALINDIA
+RSS candidates retrieved: 41
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+COMPANY 13/13: BAJFINANCE
+RSS candidates retrieved: 100
+Articles newer than checkpoint: 0
+STATUS : NO NEW VALID NEWS
+Existing latest-news record remains unchanged.
+
+
+
+####################################################################################################
+                 INCREMENTAL SEARCH SUMMARY
+####################################################################################################
+Companies Configured : 13
+Successful Searches  : 11
+New Valid Articles   : 0
+####################################################################################################
+[TIMER END] RSS News Search | Duration: 30.387s | Status: success
+
+========== SEARCH RESULTS ==========
+Articles selected: 0
+Successful companies: 11
+
+[TIMER START] Article Processing and Publishing
+[NO NEW NEWS] TCS | Checkpoint updated.
+[NO NEW NEWS] HDFCBANK | Checkpoint updated.
+[NO NEW NEWS] ICICIBANK | Checkpoint updated.
+[NO NEW NEWS] TATASTEEL | Checkpoint updated.
+[NO NEW NEWS] SBIN | Checkpoint updated.
+[NO NEW NEWS] ITC | Checkpoint updated.
+[NO NEW NEWS] SUNPHARMA | Checkpoint updated.
+[NO NEW NEWS] BHARTIARTL | Checkpoint updated.
+[NO NEW NEWS] ADANIENT | Checkpoint updated.
+[NO NEW NEWS] COALINDIA | Checkpoint updated.
+[NO NEW NEWS] BAJFINANCE | Checkpoint updated.
+[TIMER END] Article Processing and Publishing | Duration: 0.484s | Status: success
+
+[TIMER START] State Summary and Metrics Reporting
+
+========== FINTEL NEWS STATE ==========
+Companies with checkpoints : 13
+Companies with latest news : 13
+
+Latest stored news:
+RELIANCE: Reliance Industries receives ₹1.40 crore GST penalty in Jamnagar - scanx.trade
+TCS: Tata Consultancy Services (NSE: TCS) Price Target 2026: Consensus, Q2 FY27 Drivers and Risks - Kalkine India
+INFY: Infosys Q4 FY26 Results: Audited Financials, Net Profit ₹8,509 Crore, Revenue ₹46,402 Crore - scanx.trade
+HDFCBANK: News18 concludes four-city Rising Bharat Summit in partnership with HDFC Bank - BMI
+ICICIBANK: ICICI Bank, Kotak Favoured For Lower LDRs As Deposit Costs Rise, Says Goldman Sachs | Check Target Prices - NDTV Profit
+TATASTEEL: Tata Steel Share Price Target at Rs 180: Axis Securities - TopNews
+SBIN: ICICI Bank, RIL, SBI: Jefferies Names 10 Stocks To Buy As India Defies A 20-Year Earnings Trend - NDTV Profit
+ITC: Frontline Corporation Ltd inks logistics agreement with ITC Ltd - EquityBulls
+SUNPHARMA: Sun Pharmaceutical Industries Limited lifts EBITDA margin to 30.3% - Multibagg AI
+BHARTIARTL: Bharti Airtel pays ₹2.2 lakh penalty to DoT Karnataka over verification norms - scanx.trade
+ADANIENT: Adani Enterprises Unit AAHL Secures ₹2,790 Crore As Total Fundraising Reaches USD 1.35 Billion - Sahi
+COALINDIA: BEML Share Surges to a Fresh 52-Week High of ₹2,444 After Securing ₹320 Crore Order From Coal India - Kotak Neo
+BAJFINANCE: Bajaj Finance approves $5 billion Euro MTN programme for offshore debt - scanx.trade
+=======================================
+
+[TIMER END] State Summary and Metrics Reporting | Duration: 0.142s | Status: success
+
+========== FINTEL NEWS METRICS ==========
+Uptime: 8050.38s
+=========================================
+
+
+========== INGESTION CYCLE COMPLETED ==========
+
+========== LATEST NEWS SNAPSHOT ==========
+[LATEST NEWS SNAPSHOT] RELIANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3601
+[LATEST NEWS SNAPSHOT] TCS | Topic: latest-news-snapshot | Partition: 0 | Offset: 3602
+[LATEST NEWS SNAPSHOT] INFY | Topic: latest-news-snapshot | Partition: 0 | Offset: 3603
+[LATEST NEWS SNAPSHOT] HDFCBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3604
+[LATEST NEWS SNAPSHOT] ICICIBANK | Topic: latest-news-snapshot | Partition: 0 | Offset: 3605
+[LATEST NEWS SNAPSHOT] TATASTEEL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3606
+[LATEST NEWS SNAPSHOT] SBIN | Topic: latest-news-snapshot | Partition: 0 | Offset: 3607
+[LATEST NEWS SNAPSHOT] ITC | Topic: latest-news-snapshot | Partition: 0 | Offset: 3608
+[LATEST NEWS SNAPSHOT] SUNPHARMA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3609
+[LATEST NEWS SNAPSHOT] BHARTIARTL | Topic: latest-news-snapshot | Partition: 0 | Offset: 3610
+[LATEST NEWS SNAPSHOT] ADANIENT | Topic: latest-news-snapshot | Partition: 0 | Offset: 3611
+[LATEST NEWS SNAPSHOT] COALINDIA | Topic: latest-news-snapshot | Partition: 0 | Offset: 3612
+[LATEST NEWS SNAPSHOT] BAJFINANCE | Topic: latest-news-snapshot | Partition: 0 | Offset: 3613
+[SNAPSHOT COMPLETED] 13/13 companies published.
+
+Stopping FinTel News Producer...
+FinTel News Producer stopped.
+
+(.venv) C:\Users\2000209445\Desktop\FINTEL_UPDATE\news_bronze>
