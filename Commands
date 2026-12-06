@@ -1,100 +1,284 @@
-(.venv-v6) C:\Users\2000209446\Downloads\Fintel>python -c "from dotenv import load_dotenv; import os; load_dotenv('.env.v6'); print('IndianAPI key loaded:', bool(os.getenv('INDIANAPI_KEY')))"
-IndianAPI key loaded: True
+(.venv-v6) C:\Users\2000209446\Downloads\Fintel>powershell -ExecutionPolicy Bypass -File scripts\start-v6.ps1
+2026-12-06T13:31:18.634+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T13:31:18.639+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-06T13:31:18.639+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-06T13:31:18.658+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-06T13:31:18.658+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-06T13:31:18.658+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-06T13:31:18.707+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-12-06T13:31:20.286+05:30 INFO fintel_v6.common.nse REGISTRY READY equities=2641 nifty=50
+2026-12-06T13:31:20.450+05:30 INFO __main__ START engine pid=14128
+2026-12-06T13:31:20.485+05:30 INFO __main__ START news pid=20660
+2026-12-06T13:31:20.514+05:30 INFO __main__ START stock pid=37996
+2026-12-06T13:31:20.558+05:30 INFO __main__ START dashboard pid=34980
+2026-12-06T13:31:22.514+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T13:31:22.525+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-06T13:31:22.528+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-06T13:31:22.634+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T13:31:22.641+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-06T13:31:22.643+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-06T13:31:22.903+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-06T13:31:22.905+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-06T13:31:22.905+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-06T13:31:23.180+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-06T13:31:23.189+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-06T13:31:23.195+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-06T13:31:25.368+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544085349 input=4 output=4 duration=2266.4ms {} ==========
+2026-12-06T13:31:25.628+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544085609 input=7 output=7 duration=2519.0ms {} ==========
+2026-12-06T13:31:26.450+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544086432 input=5 output=5 duration=3505.9ms {} ==========
+2026-12-06T13:31:26.739+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | FAILED | batch=1796544086716 input=None output=None duration=3645.0ms {'error': 'HTTPError'} ==========
+2026-12-06T13:31:26.934+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544086929 input=None output=None duration=4075.4ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:27.599+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=0 input=17 output=17 duration=5032.8ms {'pending': 0} ==========
+2026-12-06T13:31:27.731+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=0 input=1 output=1 duration=5051.5ms {'pending': 0} ==========
+2026-12-06T13:31:28.014+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544087997 input=None output=None duration=5147.6ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:28.589+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544088585 input=4 output=4 duration=2930.2ms {} ==========
+2026-12-06T13:31:28.700+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544088680 input=None output=None duration=5838.0ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:29.111+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544089091 input=None output=None duration=6233.4ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:29.627+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544089609 input=1 output=1 duration=3953.6ms {} ==========
+2026-12-06T13:31:30.030+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544090026 input=4 output=4 duration=3265.5ms {} ==========
+2026-12-06 13:31:30.256 Uvicorn server started on 127.0.0.1:8501
+2026-12-06T13:31:30.443+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544090424 input=10 output=10 duration=3663.3ms {} ==========
 
-(.venv-v6) C:\Users\2000209446\Downloads\Fintel>python -c "from dotenv import load_dotenv; load_dotenv('.env.v6'); from fintel_v6.common.providers import indian; print(indian({'symbol':'RELIANCE','name':'Reliance Industries'}))"
-Traceback (most recent call last):
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
-    self._validate_conn(conn)
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\urllib3\connectionpool.py", line 1125, in _validate_conn
-    conn.connect()
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\urllib3\connection.py", line 878, in connect
-    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\urllib3\connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
-    ssl_sock = ssl_wrap_socket(
-               ^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\urllib3\util\ssl_.py", line 437, in ssl_wrap_socket
-    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\urllib3\util\ssl_.py", line 481, in _ssl_wrap_socket_impl
-    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Program Files\Python312\Lib\ssl.py", line 455, in wrap_socket
-    return self.sslsocket_class._create(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Program Files\Python312\Lib\ssl.py", line 1042, in _create
-    self.do_handshake()
-  File "C:\Program Files\Python312\Lib\ssl.py", line 1320, in do_handshake
-    self._sslobj.do_handshake()
-ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)
+  You can now view your Streamlit app in your browser.
 
-During handling of the above exception, another exception occurred:
+  URL: http://127.0.0.1:8501
+2026-12-06T13:31:30.853+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544090829 input=None output=None duration=3886.5ms {'error': 'RuntimeError'} ==========
 
-Traceback (most recent call last):
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\urllib3\connectionpool.py", line 494, in _make_request
-    raise new_e
-urllib3.exceptions.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)
+2026-12-06T13:31:31.264+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544091261 input=None output=None duration=3227.2ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:31.544+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | FAILED | batch=1796544091503 input=None output=None duration=2904.3ms {'error': 'HTTPError'} ==========
+2026-12-06T13:31:32.066+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544092047 input=10 output=10 duration=2414.0ms {} ==========
+2026-12-06T13:31:32.651+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=1 input=30 output=30 duration=4989.1ms {'pending': 0} ==========
+2026-12-06T13:31:32.758+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=1 input=1 output=1 duration=4999.8ms {'pending': 0} ==========
+2026-12-06T13:31:33.173+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544093152 input=1 output=1 duration=2705.6ms {} ==========
+2026-12-06T13:31:33.238+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544093218 input=None output=None duration=4101.8ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:33.500+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544093479 input=None output=None duration=4363.5ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:33.923+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544093904 input=48 output=48 duration=3457.5ms {} ==========
+2026-12-06T13:31:34.109+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544094087 input=None output=None duration=3223.1ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:34.183+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | FAILED | batch=1796544094159 input=None output=None duration=2088.7ms {'error': 'HTTPError'} ==========
+2026-12-06T13:31:36.141+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796544096122 input=1 output=1 duration=4852.5ms {'source': 'Economic Times'} ==========
+2026-12-06T13:31:37.245+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544097224 input=None outpu
+2026-12-06T13:31:31.264+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544091261 input=None output=None duration=3227.2ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:31.544+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | FAILED | batch=1796544091503 input=None output=None duration=2904.3ms {'error': 'HTTPError'} ==========
+2026-12-06T13:31:32.066+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544092047 input=10 output=10 duration=2414.0ms {} ==========
+2026-12-06T13:31:32.651+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=1 input=30 output=30 duration=4989.1ms {'pending': 0} ==========
+2026-12-06T13:31:32.758+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=1 input=1 output=1 duration=4999.8ms {'pending': 0} ==========
+2026-12-06T13:31:33.173+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544093152 input=1 output=1 duration=2705.6ms {} ==========
+2026-12-06T13:31:33.238+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544093218 input=None output=None duration=4101.8ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:33.500+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544093479 input=None output=None duration=4363.5ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:33.923+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796544093904 input=48 output=48 duration=3457.5ms {} ==========
+2026-12-06T13:31:34.109+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544094087 input=None output=None duration=3223.1ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:34.183+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | FAILED | batch=1796544094159 input=None output=None duration=2088.7ms {'error': 'HTTPError'} ==========
+2026-12-06T13:31:36.141+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796544096122 input=1 output=1 duration=4852.5ms {'source': 'Economic Times'} ==========
+2026-12-06T13:31:37.245+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544097224 input=None output=None duration=3721.3ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:37.475+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544097458 input=None output=None duration=3955.2ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:37.690+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=2 input=49 output=49 duration=4997.2ms {'pending': 0} ==========
+2026-12-06T13:31:37.757+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544097734 input=None output=None duration=3625.1ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:37.838+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=2 input=19 output=19 duration=5056.2ms {'pending': 0} ==========
+2026-12-06 13:31:39.462 Please replace `use_container_width` with `width`.
 
-The above exception was the direct cause of the following exception:
+`use_container_width` will be removed after 2025-12-31.
 
-Traceback (most recent call last):
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\requests\adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
-    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='stock.indianapi.in', port=443): Max retries exceeded with url: /stock?name=Reliance+Industries (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 13:31:40.445 Please replace `use_container_width` with `width`.
 
-During handling of the above exception, another exception occurred:
+`use_container_width` will be removed after 2025-12-31.
 
-Traceback (most recent call last):
-  File "<string>", line 1, in <module>
-  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\common\providers.py", line 46, in indian
-    r=requests.get(os.getenv('INDIANAPI_URL','https://stock.indianapi.in/stock'),
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\requests\api.py", line 87, in get
-    return request("get", url, params=params, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\requests\api.py", line 71, in request
-    return session.request(method=method, url=url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\requests\sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\requests\sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\requests\adapters.py", line 727, in send
-    raise SSLError(e, request=request)
-requests.exceptions.SSLError: HTTPSConnectionPool(host='stock.indianapi.in', port=443): Max retries exceeded with url: /stock?name=Reliance+Industries (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:31:40.796+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544100792 input=None output=None duration=3867.8ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:41.339+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544101315 input=None output=None duration=3247.0ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:41.854+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544101835 input=None output=None duration=4077.6ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:42.270+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544102249 input=None output=None duration=4180.0ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:42.747+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=3 input=1 output=1 duration=5040.5ms {'pending': 0} ==========
+2026-12-06T13:31:42.962+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=3 input=51 output=51 duration=5096.7ms {'pending': 1} ==========
+2026-12-06T13:31:44.046+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544104042 input=None output=None duration=2680.7ms {'error': 'RuntimeError'} ==========
+:: loading settings :: url = jar:file:/C:/Users/2000209446/Downloads/Fintel/.venv-v6/Lib/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: C:\Users\2000209446\.ivy2\cache
+The jars for the packages stored in: C:\Users\2000209446\.ivy2\jars
+io.delta#delta-spark_2.12 added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-2f11a250-8892-4520-bd45-2ba793575b0d;1.0
+        confs: [default]
+2026-12-06T13:31:44.562+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544104542 input=None output=None duration=3202.1ms {'error': 'RuntimeError'} ==========
+        found io.delta#delta-spark_2.12;3.3.2 in central
+        found io.delta#delta-storage;3.3.2 in central
+        found org.antlr#antlr4-runtime;4.9.3 in central
+        found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.kafka#kafka-clients;3.4.1 in central
+        found org.lz4#lz4-java;1.8.0 in central
+        found org.xerial.snappy#snappy-java;1.1.10.5 in central
+        found org.slf4j#slf4j-api;2.0.7 in central
+2026-12-06T13:31:46.283+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544106263 input=None output=None duration=3131.8ms {'error': 'RuntimeError'} ==========
+        found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+        found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+2026-12-06 13:31:46.543 Please replace `use_container_width` with `width`.
 
-(.venv-v6) C:\Users\2000209446\Downloads\Fintel>
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+        found commons-logging#commons-logging;1.1.3 in central
+        found com.google.code.findbugs#jsr305;3.0.0 in central
+        found org.apache.commons#commons-pool2;2.11.1 in central
+2026-12-06 13:31:46.979 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:31:47.073+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544107069 input=None output=None duration=3937.7ms {'error': 'RuntimeError'} ==========
+:: resolution report :: resolve 2463ms :: artifacts dl 206ms
+        :: modules in use:
+        com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+        commons-logging#commons-logging;1.1.3 from central in [default]
+        io.delta#delta-spark_2.12;3.3.2 from central in [default]
+        io.delta#delta-storage;3.3.2 from central in [default]
+        org.antlr#antlr4-runtime;4.9.3 from central in [default]
+        org.apache.commons#commons-pool2;2.11.1 from central in [default]
+        org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+        org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+        org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+        org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.lz4#lz4-java;1.8.0 from central in [default]
+        org.slf4j#slf4j-api;2.0.7 from central in [default]
+        org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+        ---------------------------------------------------------------------
+        |                  |            modules            ||   artifacts   |
+        |       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+        ---------------------------------------------------------------------
+        |      default     |   14  |   0   |   0   |   0   ||   14  |   0   |
+        ---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-2f11a250-8892-4520-bd45-2ba793575b0d
+        confs: [default]
+        0 artifacts copied, 14 already retrieved (0kB/52ms)
+2026-12-06T13:31:47.812+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=4 input=0 output=0 duration=5024.4ms {'pending': 0} ==========
+2026-12-06T13:31:47.868+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544107849 input=None output=None duration=3800.5ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:48.103+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=4 input=51 output=51 duration=5116.3ms {'pending': 1} ==========
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+2026-12-06T13:31:50.959+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544110953 input=None output=None duration=3859.7ms {'error': 'RuntimeError'} ==========
+2026-12-06 13:31:51.077 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:31:51.194+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544111176 input=None output=None duration=4081.2ms {'error': 'RuntimeError'} ==========
+2026-12-06 13:31:51.291 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:31:51.375+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544111367 input=None output=None duration=3496.3ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:51.699+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796544111696 input=1 output=1 duration=6118.7ms {'source': 'Economic Times'} ==========
+2026-12-06T13:31:52.843+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=5 input=1 output=1 duration=5017.2ms {'pending': 0} ==========
+2026-12-06T13:31:53.237+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=5 input=53 output=53 duration=5100.8ms {'pending': 0} ==========
+2026-12-06T13:31:54.363+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544114341 input=None output=None duration=2960.7ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:54.552+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544114534 input=None output=None duration=2834.6ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:54.693+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544114676 input=None output=None duration=2957.2ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:54.927+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544114908 input=None output=None duration=3024.1ms {'error': 'RuntimeError'} ==========
+2026-12-06 13:31:56.083 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 13:31:56.287 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:31:57.739+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544117733 input=None output=None duration=2808.2ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:57.897+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=6 input=0 output=0 duration=5032.3ms {'pending': 0} ==========
+2026-12-06T13:31:57.996+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544117977 input=None output=None duration=3049.7ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:58.368+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=6 input=51 output=51 duration=5109.8ms {'pending': 0} ==========
+2026-12-06T13:31:59.398+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544119375 input=None output=None duration=3187.8ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:31:59.584+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544119565 input=None output=None duration=3230.0ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:32:00.376+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544120362 input=None output=None duration=2621.6ms {'error': 'RuntimeError'} ==========
+2026-12-06 13:32:01.141 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 13:32:01.427 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:32:03.032+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=7 input=1 output=1 duration=5130.7ms {'pending': 0} ==========
+2026-12-06T13:32:03.382+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=7 input=51 output=51 duration=5009.8ms {'pending': 1} ==========
+2026-12-06T13:32:03.867+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544123846 input=None output=None duration=3046.1ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:32:04.524+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544124500 input=None output=None duration=3699.6ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:32:04.701+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544124682 input=None output=None duration=3882.0ms {'error': 'RuntimeError'} ==========
+2026-12-06 13:32:06.051 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:32:06.180+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796544126173 input=1 output=1 duration=4750.3ms {'source': 'Economic Times'} ==========
+2026-12-06 13:32:06.445 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:32:07.952+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544127930 input=None output=None duration=3206.5ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:32:08.145+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=8 input=0 output=0 duration=5077.5ms {'pending': 0} ==========
+2026-12-06T13:32:08.465+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=8 input=51 output=51 duration=5059.7ms {'pending': 0} ==========
+2026-12-06T13:32:08.639+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544128621 input=None output=None duration=3897.7ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:32:08.812+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544128804 input=None output=None duration=4080.5ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:32:09.348+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544129327 input=None output=None duration=3146.8ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:32:10.888+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544130870 input=None output=None duration=2918.1ms {'error': 'RuntimeError'} ==========
+2026-12-06 13:32:11.211 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
 
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 13:32:12.051 Please replace `use_container_width` with `width`.
 
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:32:12.902+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544132880 input=None output=None duration=4064.4ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:32:13.100+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544133096 input=None output=None duration=4057.1ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:32:13.216+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=9 input=1 output=1 duration=5039.3ms {'pending': 0} ==========
+26/12/06 13:32:13 ERROR Inbox: Ignoring error
+java.lang.NullPointerException: Cannot invoke "org.apache.spark.storage.BlockManagerId.executorId()" because "idWithoutTopologyInfo" is null
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:677)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133)
+        at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+        at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+        at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+        at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+        at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+26/12/06 13:32:13 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+        at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+        at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+        at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+        at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+        at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+        at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:80)
+        at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:642)
+        at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1223)
+        at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:295)
+        at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+        at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+        at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+        at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+        at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+        at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.NullPointerException: Cannot invoke "org.apache.spark.storage.BlockManagerId.executorId()" because "idWithoutTopologyInfo" is null
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:677)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133)
+        at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+        at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+        at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+        at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+        at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+        ... 3 more
+2026-12-06T13:32:13.371+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544133349 input=None output=None duration=3999.8ms {'error': 'RuntimeError'} ==========
+2026-12-06T13:32:13.578+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=9 input=49 output=49 duration=5087.4ms {'pending': 1} ==========
+2026-12-06T13:32:13.949+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796544133928 input=None output=None duration=3039.0ms {'error': 'RuntimeError'} ==========
