@@ -1,40 +1,555 @@
 
-C:\kafka>cd /d C:\kafka
+(.venv-v6) C:\Users\2000209446\Downloads\Fintel>powershell -ExecutionPolicy Bypass -File scripts\start-v6.ps1
+2026-12-06T16:20:10.274+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T16:20:10.278+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-06T16:20:10.278+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-06T16:20:10.311+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-06T16:20:10.316+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-06T16:20:10.317+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-06T16:20:10.327+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-12-06T16:20:13.040+05:30 INFO fintel_v6.common.nse REGISTRY READY equities=2641 nifty=50
+2026-12-06T16:20:13.386+05:30 INFO __main__ START engine pid=46084
+2026-12-06T16:20:13.462+05:30 INFO __main__ START news pid=34076
+2026-12-06T16:20:13.563+05:30 INFO __main__ START stock pid=43536
+2026-12-06T16:20:13.803+05:30 INFO __main__ START dashboard pid=13068
+2026-12-06T16:20:16.786+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T16:20:16.798+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-06T16:20:16.803+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-06T16:20:16.908+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T16:20:16.920+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-06T16:20:16.921+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-06T16:20:17.258+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-06T16:20:17.260+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-06T16:20:17.261+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-06T16:20:17.461+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-06T16:20:17.464+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-06T16:20:17.466+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-06T16:20:20.631+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554220603 input=3 output=3 duration=3207.0ms {} ==========
+2026-12-06T16:20:20.953+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554220924 input=7 output=7 duration=3516.1ms {} ==========
+2026-12-06T16:20:21.199+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554221175 input=1 output=1 duration=3972.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:21.731+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554221726 input=1 output=1 duration=4521.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:21.874+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=0 input=1 output=1 duration=5074.6ms {'pending': 0} ==========
+2026-12-06T16:20:21.974+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554221952 input=5 output=5 duration=4571.0ms {} ==========
+2026-12-06T16:20:22.010+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=0 input=17 output=17 duration=5089.3ms {'pending': 2} ==========
+2026-12-06T16:20:22.437+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554222414 input=18 output=18 duration=5024.2ms {} ==========
+2026-12-06T16:20:22.600+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554222575 input=1 output=1 duration=5369.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:20:22.740 Uvicorn server started on 127.0.0.1:8501
+2026-12-06T16:20:23.536+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554223530 input=1 output=1 duration=6328.2ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:23.932+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554223905 input=1 output=1 duration=2949.5ms {} ==========
 
-C:\kafka> 
-C:\kafka>echo ================ STOCK PRICES ================
-================ STOCK PRICES ================
+  You can now view your Streamlit app in your browser.
 
-C:\kafka>kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic stock-prices --from-beginning --max-messages 3 --timeout-ms 10000
-2026-12-06T10:33:37.254797500Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-The consumer rebalance protocol (KIP-848) is production-ready! Set group.protocol=consumer to try it out. See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
-{"symbol": "ICICIBANK", "yahoo_symbol": "ICICIBANK.NS", "current_price": 1643.0, "change": -7.0, "change_percent": -0.4242424242424243, "currency": "INR", "source": "Yahoo Finance", "timestamp": "2026-12-03T10:00:00+00:00", "fetched_at": "2026-12-03T14:05:14.409009+00:00", "ingested_at": "2026-12-03T14:05:17.520261+00:00"}
-{"symbol": "TATASTEEL", "yahoo_symbol": "TATASTEEL.NS", "current_price": 161.0, "change": -0.4000000000000057, "change_percent": -0.24783147459727736, "currency": "INR", "source": "Yahoo Finance", "timestamp": "2026-12-03T09:59:59+00:00", "fetched_at": "2026-12-03T14:05:14.810721+00:00", "ingested_at": "2026-12-03T14:05:17.522012+00:00"}
-{"symbol": "SUNPHARMA", "yahoo_symbol": "SUNPHARMA.NS", "current_price": 1900.5, "change": 5.0, "change_percent": 0.2637826431020839, "currency": "INR", "source": "Yahoo Finance", "timestamp": "2026-12-03T09:59:59+00:00", "fetched_at": "2026-12-03T14:05:15.917617+00:00", "ingested_at": "2026-12-03T14:05:17.524025+00:00"}
-Processed a total of 3 messages
+  URL: http://127.0.0.1:8501
 
-C:\kafka> 
-C:\kafka>echo ================ MARKET TICKS ================
-================ MARKET TICKS ================
+2026-12-06T16:20:25.136+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554225130 input=5 output=5 duration=4175.1ms {} ==========
+2026-12-06T16:20:25.846+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554225818 input=1 output=1 duration=4069.4ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:26.348+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554226326 input=10 output=10 duration=3876.2ms {} ==========
+2026-12-06T16:20:26.477+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554226455 input=1 output=1 duration=4706.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:26.722+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554226702 input=10 output=10 duration=4252.7ms {} ==========
+2026-12-06T16:20:26.981+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=1 input=0 output=0 duration=5074.8ms {'pending': 0} ==========
+2026-12-06T16:20:27.060+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=1 input=216 output=216 duration=5012.3ms {'pending': 0} ==========
+2026-12-06T16:20:27.145+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554227124 input=7 output=7 duration=3153.1ms {} ==========
+2026-12-06T16:20:28.050+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554228044 input=10 output=10 duration=2875.1ms {} ==========
+2026-12-06T16:20:28.994+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554228971 input=1 output=1 duration=6349.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:29.317+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554229293 input=1 output=1 duration=5730.2ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:30.056+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554230025 input=1 output=1 duration=4179.8ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:30.138+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554230110 input=20 output=20 duration=2949.3ms {} ==========
+2026-12-06T16:20:30.341+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554230319 input=1 output=1 duration=3832.2ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:30.534+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554230510 input=36 output=36 duration=3349.7ms {} ==========
+2026-12-06T16:20:30.962+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554230956 input=1 output=1 duration=3796.1ms {} ==========
+2026-12-06T16:20:32.055+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=2 input=1 output=1 duration=5026.1ms {'pending': 0} ==========
+2026-12-06T16:20:32.126+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=2 input=407 output=407 duration=5025.1ms {'pending': 10} ==========
+2026-12-06T16:20:33.332+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554233306 input=1 output=1 duration=3984.5ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:33.701+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554233697 input=1 output=1 duration=4375.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:34.315+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554234291 input=1 output=1 duration=3948.4ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:34.709+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554234683 input=1 output=1 duration=3740.1ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:37.158+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=3 input=0 output=0 duration=5085.8ms {'pending': 0} ==========
+2026-12-06T16:20:37.245+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=3 input=618 output=618 duration=5058.1ms {'pending': 13} ==========
+2026-12-06T16:20:38.370+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554238345 input=1 output=1 duration=4998.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:38.949+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554238917 input=1 output=1 duration=5209.1ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:39.319+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554239290 input=1 output=1 duration=4581.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:39.596+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554239555 input=1 output=1 duration=4023.1ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:42.222+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=4 input=1 output=1 duration=5030.5ms {'pending': 0} ==========
+2026-12-06T16:20:42.374+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=4 input=664 output=664 duration=5064.5ms {'pending': 0} ==========
+2026-12-06T16:20:44.585+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554244548 input=1 output=1 duration=4167.2ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:44.949+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554244924 input=1 output=1 duration=4543.5ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:46.835+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554246801 input=1 output=1 duration=7153.3ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:47.393+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=5 input=0 output=0 duration=5057.1ms {'pending': 0} ==========
+2026-12-06T16:20:47.552+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=5 input=598 output=598 duration=5138.7ms {'pending': 14} ==========
+:: loading settings :: url = jar:file:/C:/Users/2000209446/Downloads/Fintel/.venv-v6/Lib/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: C:\Users\2000209446\.ivy2\cache
+The jars for the packages stored in: C:\Users\2000209446\.ivy2\jars
+io.delta#delta-spark_2.12 added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-d3e22b26-5ebe-4d3a-ab7e-9956d0b83013;1.0
+        confs: [default]
+2026-12-06T16:20:49.685+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554249664 input=1 output=1 duration=9283.4ms {'source': 'Yahoo Finance'} ==========
+        found io.delta#delta-spark_2.12;3.3.2 in central
+2026-12-06T16:20:50.177+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554250153 input=1 output=1 duration=5564.5ms {'source': 'Yahoo Finance'} ==========
+        found io.delta#delta-storage;3.3.2 in central
+        found org.antlr#antlr4-runtime;4.9.3 in central
+2026-12-06T16:20:50.873+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554250813 input=1 output=1 duration=5860.7ms {'source': 'Yahoo Finance'} ==========
+        found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.kafka#kafka-clients;3.4.1 in central
+        found org.lz4#lz4-java;1.8.0 in central
+        found org.xerial.snappy#snappy-java;1.1.10.5 in central
+        found org.slf4j#slf4j-api;2.0.7 in central
+        found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+2026-12-06T16:20:52.648+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=6 input=1 output=1 duration=5093.4ms {'pending': 0} ==========
+        found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+2026-12-06T16:20:52.888+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=6 input=625 output=625 duration=5196.0ms {'pending': 26} ==========
+        found commons-logging#commons-logging;1.1.3 in central
+        found com.google.code.findbugs#jsr305;3.0.0 in central
+        found org.apache.commons#commons-pool2;2.11.1 in central
+:: resolution report :: resolve 4118ms :: artifacts dl 412ms
+        :: modules in use:
+        com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+        commons-logging#commons-logging;1.1.3 from central in [default]
+        io.delta#delta-spark_2.12;3.3.2 from central in [default]
+        io.delta#delta-storage;3.3.2 from central in [default]
+        org.antlr#antlr4-runtime;4.9.3 from central in [default]
+        org.apache.commons#commons-pool2;2.11.1 from central in [default]
+        org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+        org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+        org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+        org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.lz4#lz4-java;1.8.0 from central in [default]
+        org.slf4j#slf4j-api;2.0.7 from central in [default]
+        org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+        ---------------------------------------------------------------------
+        |                  |            modules            ||   artifacts   |
+        |       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+        ---------------------------------------------------------------------
+        |      default     |   14  |   0   |   0   |   0   ||   14  |   0   |
+        ---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-d3e22b26-5ebe-4d3a-ab7e-9956d0b83013
+        confs: [default]
+        0 artifacts copied, 14 already retrieved (0kB/109ms)
+2026-12-06T16:20:55.265+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554255231 input=1 output=1 duration=8391.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:56.086+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554256080 input=1 output=1 duration=5197.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:20:56.559+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554256530 input=1 output=1 duration=5648.1ms {'source': 'Yahoo Finance'} ==========
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+2026-12-06T16:20:57.968+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=7 input=1 output=1 duration=5251.1ms {'pending': 0} ==========
+2026-12-06T16:20:58.107+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=7 input=625 output=625 duration=5101.3ms {'pending': 0} ==========
+2026-12-06T16:20:59.149+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554259133 input=1 output=1 duration=8250.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:02.051+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554261997 input=1 output=1 duration=5425.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:02.396+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554262358 input=1 output=1 duration=5785.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:03.080+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=8 input=0 output=0 duration=5028.6ms {'pending': 0} ==========
+2026-12-06T16:21:03.328+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=8 input=637 output=637 duration=5166.5ms {'pending': 39} ==========
+2026-12-06T16:21:03.379+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554263319 input=1 output=1 duration=6747.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:08.112+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=9 input=1 output=1 duration=5007.8ms {'pending': 0} ==========
+2026-12-06T16:21:08.416+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554268390 input=1 output=1 duration=9229.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:08.425+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=9 input=599 output=599 duration=5070.1ms {'pending': 13} ==========
+2026-12-06T16:21:08.698+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554268669 input=1 output=1 duration=6269.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:08.966+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554268954 input=1 output=1 duration=6553.1ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:12.027+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554272010 input=1 output=1 duration=8589.5ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:13.231+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=10 input=0 output=0 duration=5076.2ms {'pending': 0} ==========
+2026-12-06T16:21:13.280+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554273240 input=1 output=1 duration=4272.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:13.537+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=10 input=663 output=663 duration=5051.9ms {'pending': 13} ==========
+2026-12-06T16:21:13.615+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554273591 input=1 output=1 duration=4623.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:14.217+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554274170 input=1 output=1 duration=5202.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:17.235+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554277203 input=1 output=1 duration=5172.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:18.455+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=11 input=1 output=1 duration=5171.4ms {'pending': 0} ==========
+2026-12-06T16:21:18.679+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554278635 input=1 output=1 duration=5016.5ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:18.766+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=11 input=664 output=664 duration=5195.0ms {'pending': 26} ==========
+2026-12-06T16:21:19.073+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554279058 input=1 output=1 duration=5438.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:19.989+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554279939 input=1 output=1 duration=5721.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:23.513+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=12 input=0 output=0 duration=5036.0ms {'pending': 0} ==========
+2026-12-06T16:21:23.859+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=12 input=663 output=663 duration=5067.5ms {'pending': 26} ==========
+2026-12-06T16:21:23.875+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554283845 input=1 output=1 duration=6607.5ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:24.193+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554284157 input=1 output=1 duration=5084.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:24.449+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554284424 input=1 output=1 duration=4985.4ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:25.134+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554285110 input=1 output=1 duration=5104.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:28.549+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=13 input=1 output=1 duration=5024.2ms {'pending': 0} ==========
+2026-12-06T16:21:28.785+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554288738 input=1 output=1 duration=4287.9ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:28.915+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=13 input=664 output=664 duration=5033.7ms {'pending': 13} ==========
+2026-12-06T16:21:29.140+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554289101 input=1 output=1 duration=4650.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:21:29.727 Please replace `use_container_width` with `width`.
 
-C:\kafka>kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic market-ticks --from-beginning --max-messages 3 --timeout-ms 10000
-2026-12-06T10:33:52.640558200Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-The consumer rebalance protocol (KIP-848) is production-ready! Set group.protocol=consumer to try it out. See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
-{"kind": "stock", "symbol": "APOLLOHOSP", "event_id": "5c78052244717fdac16f821dbf1403fa120c666283a4f80775e33a7541dfd853", "price": 9281.0, "volume": null, "volume_kind": "unknown", "event_time": "2026-12-04T09:58:47+00:00", "fetched_at": "2026-12-06T08:36:38.339365+00:00", "source": "Yahoo Finance", "timestamp_quality": "provider", "mode": "live", "control": false, "snapshot": true, "publication_id": "82bbe70393d2d3de713ff29d1eede8e53f65cc7bd3d9eb0af10d5de39c4fb742", "published_at": "2026-12-06T08:36:40.077245+00:00"}
-{"kind": "stock", "symbol": "APOLLOHOSP", "event_id": "5c78052244717fdac16f821dbf1403fa120c666283a4f80775e33a7541dfd853", "price": 9281.0, "volume": null, "volume_kind": "unknown", "event_time": "2026-12-04T09:58:47+00:00", "fetched_at": "2026-12-06T08:36:38.339365+00:00", "source": "Yahoo Finance", "timestamp_quality": "provider", "mode": "live", "control": false, "snapshot": true, "publication_id": "baf5f640b52595883237734929279f7cc773b8c873271f3b861f2fbae7cf056e", "published_at": "2026-12-06T08:36:40.157095+00:00"}
-{"kind": "stock", "symbol": "APOLLOHOSP", "event_id": "5c78052244717fdac16f821dbf1403fa120c666283a4f80775e33a7541dfd853", "price": 9281.0, "volume": null, "volume_kind": "unknown", "event_time": "2026-12-04T09:58:47+00:00", "fetched_at": "2026-12-06T08:36:38.339365+00:00", "source": "Yahoo Finance", "timestamp_quality": "provider", "mode": "live", "control": false, "snapshot": true, "publication_id": "c6b622e48da1bb82dc6e04b5a99791ad0e30e47e87476fc07fa96611ebb28b5b", "published_at": "2026-12-06T08:36:40.272274+00:00"}
-Processed a total of 3 messages
+`use_container_width` will be removed after 2025-12-31.
 
-C:\kafka> 
-C:\kafka>echo ================ SIMULATED MARKET TICKS ================
-================ SIMULATED MARKET TICKS ================
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:30.413+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554290385 input=1 output=1 duration=5936.3ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:31.068+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554291024 input=1 output=1 duration=5889.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:33.574+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=14 input=0 output=0 duration=5012.8ms {'pending': 0} ==========
+2026-12-06T16:21:33.660+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554293621 input=1 output=1 duration=4476.8ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:33.926+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554293898 input=1 output=1 duration=4752.8ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:33.994+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=14 input=663 output=663 duration=5020.7ms {'pending': 13} ==========
+2026-12-06 16:21:34.654 Please replace `use_container_width` with `width`.
 
-C:\kafka>kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic market-ticks-sim --from-beginning --max-messages 3 --timeout-ms 10000
-2026-12-06T10:34:09.067876Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-The consumer rebalance protocol (KIP-848) is production-ready! Set group.protocol=consumer to try it out. See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
-{"kind": "stock", "symbol": "__CLOCK__", "event_id": "9c0cee33285ba20d9490be57eb53234064b40435b2630f490fc132ba98b14fc6", "article_id": "9c0cee33285ba20d9490be57eb53234064b40435b2630f490fc132ba98b14fc6", "event_time": "2026-12-06T07:32:55.351538+00:00", "published_at": "2026-12-06T07:32:55.351538+00:00", "fetched_at": "2026-12-06T07:32:55.351538+00:00", "control": true, "mode": "sim"}
-{"kind": "stock", "symbol": "__CLOCK__", "event_id": "c74f9bb9fdcc72018aab69baffd5404fcd7b96f47334eb391c242bf8c4f2e898", "article_id": "c74f9bb9fdcc72018aab69baffd5404fcd7b96f47334eb391c242bf8c4f2e898", "event_time": "2026-12-06T07:33:06.502387+00:00", "published_at": "2026-12-06T07:33:06.502387+00:00", "fetched_at": "2026-12-06T07:33:06.502387+00:00", "control": true, "mode": "sim"}
-{"kind": "stock", "symbol": "__CLOCK__", "event_id": "50ca3c9a4e18ae8507a799f9673ed560b1e0b4c216604d48796dd3d84e6e08da", "article_id": "50ca3c9a4e18ae8507a799f9673ed560b1e0b4c216604d48796dd3d84e6e08da", "event_time": "2026-12-06T07:33:15.508958+00:00", "published_at": "2026-12-06T07:33:15.508958+00:00", "fetched_at": "2026-12-06T07:33:15.508958+00:00", "control": true, "mode": "sim"}
-Processed a total of 3 messages
+`use_container_width` will be removed after 2025-12-31.
 
-C:\kafka>has context menu
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:37.090+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554297079 input=1 output=1 duration=6660.3ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:21:37.346 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:38.678+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=15 input=1 output=1 duration=5016.2ms {'pending': 0} ==========
+26/12/06 16:21:39 ERROR Inbox: Ignoring error
+java.lang.NullPointerException: Cannot invoke "org.apache.spark.storage.BlockManagerId.executorId()" because "idWithoutTopologyInfo" is null
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:677)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133)
+        at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+        at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+        at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+        at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+        at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-06T16:21:39.258+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554299234 input=1 output=1 duration=8164.1ms {'source': 'Yahoo Finance'} ==========
+26/12/06 16:21:39 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+        at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+        at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+        at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+        at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+        at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+        at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:80)
+        at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:642)
+        at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1223)
+        at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:295)
+        at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+        at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+        at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+        at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+        at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+        at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.NullPointerException: Cannot invoke "org.apache.spark.storage.BlockManagerId.executorId()" because "idWithoutTopologyInfo" is null
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:677)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133)
+        at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+        at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+        at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+        at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+        at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+        ... 3 more
+2026-12-06T16:21:39.389+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=15 input=651 output=651 duration=5346.9ms {'pending': 39} ==========
+2026-12-06T16:21:40.160+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554300061 input=1 output=1 duration=6132.9ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:40.515+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796554300449 input=5 output=5 duration=5929.9ms {} ==========
+2026-12-06T16:21:40.695+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554300638 input=1 output=1 duration=6428.5ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:21:40.750 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:41.339+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554301243 input=1 output=1 duration=7031.8ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:21:43.109 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:43.736+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=16 input=0 output=0 duration=5006.5ms {'pending': 0} ==========
+2026-12-06T16:21:44.520+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=16 input=663 output=663 duration=5082.7ms {'pending': 13} ==========
+2026-12-06T16:21:45.528+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554305496 input=1 output=1 duration=8404.5ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:21:45.740 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:45.762+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554305725 input=1 output=1 duration=6460.9ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:21:46.531 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:46.618+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554306571 input=1 output=1 duration=5229.5ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:21:46.891 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:47.075+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554307011 input=1 output=1 duration=5669.1ms {'source': 'Yahoo Finance'} ==========
+26/12/06 16:21:48 ERROR Inbox: Ignoring error
+java.lang.NullPointerException: Cannot invoke "org.apache.spark.storage.BlockManagerId.executorId()" because "idWithoutTopologyInfo" is null
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:677)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133)
+        at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+        at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+        at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+        at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+        at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+26/12/06 16:21:48 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+        at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+        at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+        at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+        at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+        at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+        at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:80)
+        at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:642)
+        at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1223)
+        at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:295)
+        at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+        at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+        at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+        at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+        at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+        at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.NullPointerException: Cannot invoke "org.apache.spark.storage.BlockManagerId.executorId()" because "idWithoutTopologyInfo" is null
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:677)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133)
+        at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+        at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+        at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+        at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+        at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+        ... 3 more
+2026-12-06T16:21:48.813+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=17 input=1 output=1 duration=5020.3ms {'pending': 0} ==========
+2026-12-06T16:21:49.751+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=17 input=664 output=664 duration=5177.7ms {'pending': 26} ==========
+2026-12-06T16:21:51.253+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554311206 input=1 output=1 duration=4128.4ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:21:51.861 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:51.986+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554311962 input=1 output=1 duration=6198.5ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:21:52.145 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:52.341+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554312318 input=1 output=1 duration=6554.2ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:52.645+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554312621 input=1 output=1 duration=5543.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:53.843+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=18 input=0 output=0 duration=5003.5ms {'pending': 0} ==========
+2026-12-06T16:21:54.698+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554314678 input=1 output=1 duration=3422.1ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:54.794+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=18 input=676 output=676 duration=5016.3ms {'pending': 0} ==========
+2026-12-06T16:21:56.193+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554316169 input=1 output=1 duration=3522.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:56.765+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554316759 input=1 output=1 duration=4112.4ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:21:56.993 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 16:21:57.446 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:21:57.791+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554317765 input=1 output=1 duration=5119.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:21:58.364+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554318352 input=1 output=1 duration=3628.7ms {'source': 'Yahoo Finance'} ==========
+26/12/06 16:21:58 ERROR Inbox: Ignoring error
+java.lang.NullPointerException: Cannot invoke "org.apache.spark.storage.BlockManagerId.executorId()" because "idWithoutTopologyInfo" is null
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:677)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133)
+        at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+        at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+        at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+        at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+        at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+26/12/06 16:21:58 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+        at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+        at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+        at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+        at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+        at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+        at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:80)
+        at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:642)
+        at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1223)
+        at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:295)
+        at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+        at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+        at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+        at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+        at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+        at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.NullPointerException: Cannot invoke "org.apache.spark.storage.BlockManagerId.executorId()" because "idWithoutTopologyInfo" is null
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:677)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133)
+        at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+        at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+        at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+        at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+        at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+        ... 3 more
+2026-12-06T16:21:58.863+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=19 input=0 output=0 duration=4988.7ms {'pending': 0} ==========
+2026-12-06T16:21:59.970+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=19 input=664 output=664 duration=5153.2ms {'pending': 13} ==========
+2026-12-06T16:22:00.844+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554320676 input=1 output=1 duration=4481.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:22:01.784 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:22:01.873+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554321851 input=1 output=1 duration=4016.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:22:02.111 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:22:02.185+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554322155 input=1 output=1 duration=3780.2ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:02.713+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554322692 input=1 output=1 duration=5912.4ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:03.906+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=20 input=1 output=1 duration=5013.3ms {'pending': 0} ==========
+2026-12-06T16:22:05.092+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=20 input=676 output=676 duration=5035.0ms {'pending': 0} ==========
+2026-12-06T16:22:05.279+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554325273 input=1 output=1 duration=3757.2ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:05.374+05:30 INFO py4j.java_gateway Callback Server Starting
+2026-12-06T16:22:05.385+05:30 INFO py4j.java_gateway Socket listening on ('127.0.0.1', 60884)
+2026-12-06T16:22:06.057+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554326035 input=1 output=1 duration=3835.3ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:06.329+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554326308 input=1 output=1 duration=4107.3ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:22:07.223 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 16:22:07.684 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:22:08.176+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554328170 input=1 output=1 duration=5450.8ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:08.942+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=21 input=0 output=0 duration=4993.7ms {'pending': 0} ==========
+2026-12-06T16:22:10.059+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554330024 input=1 output=1 duration=4738.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:10.287+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=21 input=638 output=638 duration=5152.6ms {'pending': 13} ==========
+2026-12-06T16:22:12.125+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554332095 input=1 output=1 duration=6036.8ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:13.073+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554333067 input=1 output=1 duration=6468.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:14.172+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=22 input=1 output=1 duration=5002.5ms {'pending': 0} ==========
+26/12/06 16:22:14 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+2026-12-06 16:22:14.377 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:22:15.012+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554335004 input=1 output=1 duration=6807.4ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:15.084+05:30 INFO py4j.clientserver Python Server ready to receive messages
+2026-12-06T16:22:15.104+05:30 INFO py4j.clientserver Received command c on object id p0
+2026-12-06T16:22:15.140+05:30 INFO fintel_v6.audit.progress QUERY START bronze_stock 4681bbf0-5d5b-4004-8cda-f700dc401582
+26/12/06 16:22:15 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+2026-12-06T16:22:15.597+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=22 input=663 output=663 duration=5257.9ms {'pending': 26} ==========
+2026-12-06T16:22:15.604+05:30 INFO py4j.clientserver Python Server ready to receive messages
+2026-12-06T16:22:15.609+05:30 INFO py4j.clientserver Received command c on object id p0
+2026-12-06T16:22:15.621+05:30 INFO fintel_v6.audit.progress QUERY START bronze_news 95988714-19c1-4551-afbd-2bc9b75cff37
+2026-12-06 16:22:16.350 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:22:17.199+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554337190 input=1 output=1 duration=7107.1ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:18.281+05:30 INFO py4j.clientserver Python Server ready to receive messages
+2026-12-06T16:22:18.281+05:30 INFO py4j.clientserver Received command c on object id p0
+2026-12-06T16:22:18.286+05:30 INFO fintel_v6.audit.progress QUERY END 95988714-19c1-4551-afbd-2bc9b75cff37 exception=None
+2026-12-06T16:22:18.440+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554338407 input=1 output=1 duration=5832.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:18.556+05:30 INFO py4j.clientserver Received command c on object id p0
+2026-12-06T16:22:18.561+05:30 INFO fintel_v6.audit.progress QUERY END 4681bbf0-5d5b-4004-8cda-f700dc401582 exception=None
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\engine.py", line 30, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\engine.py", line 16, in main
+    queries.extend(stock.start(s))
+                   ^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\silver\stock.py", line 12, in start
+    d=build(s.readStream.format('delta').load(str(DATA/'bronze'/'stock')))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\sql\streaming\readwriter.py", line 302, in load
+    return self._df(self._jreader.load(path))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\py4j\java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 185, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [DELTA_SCHEMA_NOT_SET] Table schema is not set.  Write data into it or use CREATE TABLE to set the schema.
+2026-12-06T16:22:19.195+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=23 input=1 output=1 duration=5004.1ms {'pending': 0} ==========
+2026-12-06T16:22:19.434+05:30 INFO py4j.clientserver Closing down clientserver connection
+2026-12-06T16:22:19.722+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554339681 input=1 output=1 duration=6602.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:20.689+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=23 input=612 output=612 duration=5081.6ms {'pending': 13} ==========
+ERROR: The process with PID 22532 (child process of PID 34880) could not be terminated.
+Reason: There is no running instance of the task.
+2026-12-06T16:22:22.313+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554342288 input=1 output=1 duration=3847.9ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:23.565+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554343540 input=1 output=1 duration=5099.9ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:23.886+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554343880 input=1 output=1 duration=4158.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:24.305+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=24 input=0 output=0 duration=5016.2ms {'pending': 0} ==========
+2026-12-06T16:22:24.607+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554344581 input=1 output=1 duration=4859.1ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:25.305+05:30 WARNING __main__ RESTART engine previous exit=1
+2026-12-06T16:22:25.539+05:30 INFO __main__ START engine pid=16896
+2026-12-06T16:22:25.734+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=24 input=663 output=663 duration=5017.4ms {'pending': 0} ==========
+2026-12-06T16:22:26.094+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554346069 input=1 output=1 duration=3757.1ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:27.586+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554347560 input=1 output=1 duration=3674.2ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:22:27.836 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 16:22:28.222 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:22:28.604+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554348579 input=1 output=1 duration=4692.9ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:28.827+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554348804 input=1 output=1 duration=4196.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:29.313+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=25 input=0 output=0 duration=5002.0ms {'pending': 0} ==========
+2026-12-06T16:22:29.595+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554349570 input=1 output=1 duration=3475.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:30.758+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=25 input=651 output=651 duration=5001.5ms {'pending': 13} ==========
+2026-12-06T16:22:31.038+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554351016 input=1 output=1 duration=3429.1ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:22:31.758 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 16:22:32.077 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:22:32.772+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554352750 input=1 output=1 duration=3922.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:33.118+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554353078 input=1 output=1 duration=4250.0ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:33.449+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554353420 input=1 output=1 duration=3824.9ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:34.397+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=26 input=1 output=1 duration=5056.0ms {'pending': 0} ==========
+2026-12-06T16:22:35.158+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554355128 input=1 output=1 duration=3358.5ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:35.785+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=26 input=663 output=663 duration=5019.9ms {'pending': 0} ==========
+2026-12-06 16:22:36.858 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 16:22:37.075 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:22:37.327+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554357299 input=1 output=1 duration=3371.3ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:37.546+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554357527 input=1 output=1 duration=3848.3ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:37.724+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554357703 input=1 output=1 duration=4023.3ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:39.116+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554359091 input=1 output=1 duration=3343.8ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:39.469+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=27 input=0 output=0 duration=5046.0ms {'pending': 0} ==========
+2026-12-06T16:22:40.899+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=27 input=651 output=651 duration=5105.1ms {'pending': 13} ==========
+2026-12-06T16:22:41.397+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554361374 input=1 output=1 duration=3650.3ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:41.751+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554361730 input=1 output=1 duration=3632.6ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:22:42.004 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:22:42.223+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554362216 input=1 output=1 duration=4118.7ms {'source': 'Yahoo Finance'} ==========
+2026-12-06 16:22:42.564 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T16:22:43.155+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554363131 input=1 output=1 duration=3777.2ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:44.592+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=28 input=1 output=1 duration=5017.1ms {'pending': 0} ==========
+2026-12-06T16:22:45.832+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796554365799 input=1 output=1 duration=4400.8ms {'source': 'Yahoo Finance'} ==========
+2026-12-06T16:22:45.953+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=28 input=663 output=663 duration=5030.4ms {'pending': 0} ==========
+2026-12-06 16:22:46.796 Please re
