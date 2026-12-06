@@ -1,47 +1,40 @@
+
 C:\kafka>cd /d C:\kafka
 
 C:\kafka> 
-C:\kafka>echo ================ STOCK-PRICES ================
-================ STOCK-PRICES ================
+C:\kafka>echo ================ STOCK PRICES ================
+================ STOCK PRICES ================
 
-C:\kafka>kafka-get-offsets.bat --bootstrap-server localhost:9092 --topic stock-prices --time -1
-2026-12-06T10:28:21.311647900Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-stock-prices:0:736439
-stock-prices:1:737257
-stock-prices:2:741692
-
-C:\kafka> 
-C:\kafka>echo ================ MARKET-TICKS ================
-================ MARKET-TICKS ================
-
-C:\kafka>kafka-get-offsets.bat --bootstrap-server localhost:9092 --topic market-ticks --time -1
-2026-12-06T10:28:50.196771700Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-market-ticks:0:329163
-market-ticks:1:397365
-market-ticks:2:131998
+C:\kafka>kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic stock-prices --from-beginning --max-messages 3 --timeout-ms 10000
+2026-12-06T10:33:37.254797500Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
+The consumer rebalance protocol (KIP-848) is production-ready! Set group.protocol=consumer to try it out. See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
+{"symbol": "ICICIBANK", "yahoo_symbol": "ICICIBANK.NS", "current_price": 1643.0, "change": -7.0, "change_percent": -0.4242424242424243, "currency": "INR", "source": "Yahoo Finance", "timestamp": "2026-12-03T10:00:00+00:00", "fetched_at": "2026-12-03T14:05:14.409009+00:00", "ingested_at": "2026-12-03T14:05:17.520261+00:00"}
+{"symbol": "TATASTEEL", "yahoo_symbol": "TATASTEEL.NS", "current_price": 161.0, "change": -0.4000000000000057, "change_percent": -0.24783147459727736, "currency": "INR", "source": "Yahoo Finance", "timestamp": "2026-12-03T09:59:59+00:00", "fetched_at": "2026-12-03T14:05:14.810721+00:00", "ingested_at": "2026-12-03T14:05:17.522012+00:00"}
+{"symbol": "SUNPHARMA", "yahoo_symbol": "SUNPHARMA.NS", "current_price": 1900.5, "change": 5.0, "change_percent": 0.2637826431020839, "currency": "INR", "source": "Yahoo Finance", "timestamp": "2026-12-03T09:59:59+00:00", "fetched_at": "2026-12-03T14:05:15.917617+00:00", "ingested_at": "2026-12-03T14:05:17.524025+00:00"}
+Processed a total of 3 messages
 
 C:\kafka> 
-C:\kafka>echo ================ MARKET-TICKS-SIM ================
-================ MARKET-TICKS-SIM ================
+C:\kafka>echo ================ MARKET TICKS ================
+================ MARKET TICKS ================
 
-C:\kafka>kafka-get-offsets.bat --bootstrap-server localhost:9092 --topic market-ticks-sim --time -1
-2026-12-06T10:29:00.521479200Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-market-ticks-sim:0:0
-market-ticks-sim:1:165
-market-ticks-sim:2:0
-
-C:\kafka> 
-C:\kafka>echo ================ CONSUMER GROUP DETAILS ================
-================ CONSUMER GROUP DETAILS ================
-
-C:\kafka>kafka-consumer-groups.bat --bootstrap-server localhost:9092 --describe --all-groups
-2026-12-06T10:29:12.409713900Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-
-Consumer group 'fintel-bronze-news-consumer' has no active members.
-
-GROUP                       TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
-fintel-bronze-news-consumer raw-news-events 0          372             426             54              -               -               -
-fintel-bronze-news-consumer raw-news-events 1          365             1132            767             -               -               -
-fintel-bronze-news-consumer raw-news-events 2          324             345             21              -               -               -
+C:\kafka>kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic market-ticks --from-beginning --max-messages 3 --timeout-ms 10000
+2026-12-06T10:33:52.640558200Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
+The consumer rebalance protocol (KIP-848) is production-ready! Set group.protocol=consumer to try it out. See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
+{"kind": "stock", "symbol": "APOLLOHOSP", "event_id": "5c78052244717fdac16f821dbf1403fa120c666283a4f80775e33a7541dfd853", "price": 9281.0, "volume": null, "volume_kind": "unknown", "event_time": "2026-12-04T09:58:47+00:00", "fetched_at": "2026-12-06T08:36:38.339365+00:00", "source": "Yahoo Finance", "timestamp_quality": "provider", "mode": "live", "control": false, "snapshot": true, "publication_id": "82bbe70393d2d3de713ff29d1eede8e53f65cc7bd3d9eb0af10d5de39c4fb742", "published_at": "2026-12-06T08:36:40.077245+00:00"}
+{"kind": "stock", "symbol": "APOLLOHOSP", "event_id": "5c78052244717fdac16f821dbf1403fa120c666283a4f80775e33a7541dfd853", "price": 9281.0, "volume": null, "volume_kind": "unknown", "event_time": "2026-12-04T09:58:47+00:00", "fetched_at": "2026-12-06T08:36:38.339365+00:00", "source": "Yahoo Finance", "timestamp_quality": "provider", "mode": "live", "control": false, "snapshot": true, "publication_id": "baf5f640b52595883237734929279f7cc773b8c873271f3b861f2fbae7cf056e", "published_at": "2026-12-06T08:36:40.157095+00:00"}
+{"kind": "stock", "symbol": "APOLLOHOSP", "event_id": "5c78052244717fdac16f821dbf1403fa120c666283a4f80775e33a7541dfd853", "price": 9281.0, "volume": null, "volume_kind": "unknown", "event_time": "2026-12-04T09:58:47+00:00", "fetched_at": "2026-12-06T08:36:38.339365+00:00", "source": "Yahoo Finance", "timestamp_quality": "provider", "mode": "live", "control": false, "snapshot": true, "publication_id": "c6b622e48da1bb82dc6e04b5a99791ad0e30e47e87476fc07fa96611ebb28b5b", "published_at": "2026-12-06T08:36:40.272274+00:00"}
+Processed a total of 3 messages
 
 C:\kafka> 
+C:\kafka>echo ================ SIMULATED MARKET TICKS ================
+================ SIMULATED MARKET TICKS ================
+
+C:\kafka>kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic market-ticks-sim --from-beginning --max-messages 3 --timeout-ms 10000
+2026-12-06T10:34:09.067876Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
+The consumer rebalance protocol (KIP-848) is production-ready! Set group.protocol=consumer to try it out. See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
+{"kind": "stock", "symbol": "__CLOCK__", "event_id": "9c0cee33285ba20d9490be57eb53234064b40435b2630f490fc132ba98b14fc6", "article_id": "9c0cee33285ba20d9490be57eb53234064b40435b2630f490fc132ba98b14fc6", "event_time": "2026-12-06T07:32:55.351538+00:00", "published_at": "2026-12-06T07:32:55.351538+00:00", "fetched_at": "2026-12-06T07:32:55.351538+00:00", "control": true, "mode": "sim"}
+{"kind": "stock", "symbol": "__CLOCK__", "event_id": "c74f9bb9fdcc72018aab69baffd5404fcd7b96f47334eb391c242bf8c4f2e898", "article_id": "c74f9bb9fdcc72018aab69baffd5404fcd7b96f47334eb391c242bf8c4f2e898", "event_time": "2026-12-06T07:33:06.502387+00:00", "published_at": "2026-12-06T07:33:06.502387+00:00", "fetched_at": "2026-12-06T07:33:06.502387+00:00", "control": true, "mode": "sim"}
+{"kind": "stock", "symbol": "__CLOCK__", "event_id": "50ca3c9a4e18ae8507a799f9673ed560b1e0b4c216604d48796dd3d84e6e08da", "article_id": "50ca3c9a4e18ae8507a799f9673ed560b1e0b4c216604d48796dd3d84e6e08da", "event_time": "2026-12-06T07:33:15.508958+00:00", "published_at": "2026-12-06T07:33:15.508958+00:00", "fetched_at": "2026-12-06T07:33:15.508958+00:00", "control": true, "mode": "sim"}
+Processed a total of 3 messages
+
+C:\kafka>has context menu
