@@ -1,4 +1,9 @@
-# FinTel V6 — dynamic NSE market and news streaming
+
+(.venv-v6) C:\Users\2000209446\Downloads\Fintel>python --version        
+Python 3.12.2
+
+(.venv-v6) C:\Users\2000209446\Downloads\Fintel>type README_V6.md
+# FinTel V6 ΓÇö dynamic NSE market and news streaming
 
 **Engineering candidate for user acceptance, not a certified performance release.** V5 and main are preserved. The local and Codespaces branches share the V6 code; only deployment defaults differ.
 
@@ -105,3 +110,24 @@ Data is under .fintel-v6/sim or live. Kafka retention is 72h in Compose. Delta r
 ## 8. Specification traceability and limitations
 
 Five-minute sliding / one-minute slide / ten-minute watermark implemented in Gold; actual Spark join present. No same-window news is carried forever. Delta and PostgreSQL outputs are separate. Simulation includes price/volume/timestamps. Raw Bronze includes rejected sources. Kafka runs KRaft instead of ZooKeeper, with default three partitions and RF1. The original rubric requires measured under-two-second Silver, broker recovery, 4-minute delayed news, and a queryable correlation demonstration. Those acceptance checks remain outstanding until tested. This version is a candidate, not a claim of all rubric tests passing.
+
+(.venv-v6) C:\Users\2000209446\Downloads\Fintel>type scripts\setup-v6.ps1
+$ErrorActionPreference = 'Stop'
+Set-Location (Join-Path $PSScriptRoot '..')
+java -version
+if ($LASTEXITCODE -ne 0) { throw 'Install Java 17 first' }
+py -3.11 -m venv .venv-v6
+if ($LASTEXITCODE -ne 0) { throw 'Python 3.11 venv setup failed' }
+$python = (Resolve-Path '.venv-v6\Scripts\python.exe').Path
+& $python -m pip install --upgrade pip
+if ($LASTEXITCODE -ne 0) { throw 'pip upgrade failed' }
+& $python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+if ($LASTEXITCODE -ne 0) { throw 'PyTorch install failed' }
+& $python -m pip install -r fintel_v6/requirements.txt
+if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed' }
+if (-not (Test-Path '.env.v6')) { Copy-Item '.env.v6.example' '.env.v6' }
+& $python -m compileall -q fintel_v6
+& $python -m pytest -q tests_v6
+if ($LASTEXITCODE -ne 0) { throw 'Tests failed' }
+
+(.venv-v6) C:\Users\2000209446\Downloads\Fintel>
