@@ -1,69 +1,961 @@
-(.venv-v6) C:\Users\2000209446\Downloads\Fintel>powershell -ExecutionPolicy Bypass -File scripts\start-v6.ps1
-2026-12-06T13:02:48.649+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T13:02:48.661+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
-2026-12-06T13:02:48.661+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
-2026-12-06T13:02:48.713+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
-2026-12-06T13:02:48.715+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
-2026-12-06T13:02:48.715+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
-2026-12-06T13:02:48.819+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
-2026-12-06T13:02:51.108+05:30 INFO fintel_v6.common.nse REGISTRY READY equities=2641 nifty=50
-2026-12-06T13:02:51.474+05:30 INFO __main__ START engine pid=26976
-2026-12-06T13:02:51.531+05:30 INFO __main__ START news pid=44824
-2026-12-06T13:02:51.609+05:30 INFO __main__ START stock pid=52908
-2026-12-06T13:02:51.705+05:30 INFO __main__ START dashboard pid=35896
-2026-12-06T13:02:54.885+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T13:02:54.894+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
-2026-12-06T13:02:54.894+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
-2026-12-06T13:02:54.894+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T13:02:54.901+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
-2026-12-06T13:02:54.901+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
-2026-12-06T13:02:55.452+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
-2026-12-06T13:02:55.459+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
-2026-12-06T13:02:55.460+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
-2026-12-06T13:02:55.981+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
-2026-12-06T13:02:55.986+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
-2026-12-06T13:02:55.991+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
-2026-12-06T13:02:58.808+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542378784 input=None output=None duration=3439.2ms {'error': 'SSLError'} ==========
-2026-12-06T13:02:59.408+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542379385 input=None output=None duration=4037.0ms {'error': 'SSLError'} ==========
-2026-12-06T13:02:59.531+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542379509 input=5 output=5 duration=3642.8ms {} ==========
-2026-12-06T13:02:59.895+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=0 input=20 output=20 duration=5016.7ms {'pending': 0} ==========
-2026-12-06T13:02:59.934+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=0 input=1 output=1 duration=5031.2ms {'pending': 0} ==========
-2026-12-06T13:02:59.955+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542379931 input=None output=None duration=4579.7ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:00.105+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542380084 input=14 output=14 duration=4197.9ms {} ==========
-2026-12-06T13:03:01.435+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542381429 input=4 output=4 duration=5527.0ms {} ==========
-2026-12-06 13:03:01.991 Uvicorn server started on 127.0.0.1:8501
+        found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.kafka#kafka-clients;3.4.1 in central
+        found org.lz4#lz4-java;1.8.0 in central
+        found org.xerial.snappy#snappy-java;1.1.10.5 in central
+        found org.slf4j#slf4j-api;2.0.7 in central
+        found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+        found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+        found commons-logging#commons-logging;1.1.3 in central
+        found com.google.code.findbugs#jsr305;3.0.0 in central
+        found org.apache.commons#commons-pool2;2.11.1 in central
+:: resolution report :: resolve 1979ms :: artifacts dl 66ms
+        :: modules in use:
+        com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+        commons-logging#commons-logging;1.1.3 from central in [default]
+        io.delta#delta-spark_2.12;3.3.2 from central in [default]
+        io.delta#delta-storage;3.3.2 from central in [default]
+        org.antlr#antlr4-runtime;4.9.3 from central in [default]
+        org.apache.commons#commons-pool2;2.11.1 from central in [default]
+        org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+        org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+        org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+        org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.lz4#lz4-java;1.8.0 from central in [default]
+        org.slf4j#slf4j-api;2.0.7 from central in [default]
+        org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+        ---------------------------------------------------------------------
+        |                  |            modules            ||   artifacts   |
+        |       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+        ---------------------------------------------------------------------
+        |      default     |   14  |   0   |   0   |   0   ||   14  |   0   |
+        ---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-afd62b76-2a11-4cb2-b165-bdc61f7e6e8d
+        confs: [default]
+        0 artifacts copied, 14 already retrieved (0kB/55ms)
+26/12/06 13:04:33 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+2026-12-06T13:04:36.151+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=19 input=0 output=0 duration=5046.4ms {'pending': 0} ==========
+2026-12-06T13:04:36.616+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=19 input=1 output=1 duration=5026.4ms {'pending': 0} ==========
+2026-12-06T13:04:41.183+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=20 input=1 output=1 duration=5024.5ms {'pending': 0} ==========
+26/12/06 13:04:41 ERROR SparkContext: Error initializing SparkContext.
+java.lang.RuntimeException: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.getWinUtilsPath(Shell.java:735)
+        at org.apache.hadoop.util.Shell.getSetPermissionCommand(Shell.java:270)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1139)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1125)
+        at org.apache.spark.util.Utils$.fetchFile(Utils.scala:489)
+        at org.apache.spark.SparkContext.addFile(SparkContext.scala:1790)
+        at org.apache.spark.SparkContext.$anonfun$new$16(SparkContext.scala:528)
+        at org.apache.spark.SparkContext.$anonfun$new$16$adapted(SparkContext.scala:528)
+        at scala.collection.immutable.List.foreach(List.scala:431)
+        at org.apache.spark.SparkContext.<init>(SparkContext.scala:528)
+        at org.apache.spark.api.java.JavaSparkContext.<init>(JavaSparkContext.scala:58)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:247)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:238)
+        at py4j.commands.ConstructorCommand.invokeConstructor(ConstructorCommand.java:80)
+        at py4j.commands.ConstructorCommand.execute(ConstructorCommand.java:69)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.fileNotFoundException(Shell.java:547)
+        at org.apache.hadoop.util.Shell.getHadoopHomeDir(Shell.java:568)
+        at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:591)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:688)
+        at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:79)
+        at org.apache.hadoop.conf.Configuration.getTimeDurationHelper(Configuration.java:1907)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1867)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1840)
+        at org.apache.hadoop.util.ShutdownHookManager.getShutdownTimeout(ShutdownHookManager.java:183)
+        at org.apache.hadoop.util.ShutdownHookManager$HookEntry.<init>(ShutdownHookManager.java:207)
+        at org.apache.hadoop.util.ShutdownHookManager.addShutdownHook(ShutdownHookManager.java:304)
+        at org.apache.spark.util.SparkShutdownHookManager.install(ShutdownHookManager.scala:181)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks$lzycompute(ShutdownHookManager.scala:50)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks(ShutdownHookManager.scala:48)
+        at org.apache.spark.util.ShutdownHookManager$.addShutdownHook(ShutdownHookManager.scala:153)
+        at org.apache.spark.util.ShutdownHookManager$.<init>(ShutdownHookManager.scala:58)
+        at org.apache.spark.util.ShutdownHookManager$.<clinit>(ShutdownHookManager.scala)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:242)
+        at org.apache.spark.util.SparkFileUtils.createTempDir(SparkFileUtils.scala:103)
+        at org.apache.spark.util.SparkFileUtils.createTempDir$(SparkFileUtils.scala:102)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:94)
+        at org.apache.spark.deploy.SparkSubmit.prepareSubmitEnvironment(SparkSubmit.scala:372)
+        at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:964)
+        at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:194)
+        at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:217)
+        at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:91)
+        at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1120)
+        at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1129)
+        at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
+        at org.apache.hadoop.util.Shell.checkHadoopHomeInner(Shell.java:467)
+        at org.apache.hadoop.util.Shell.checkHadoopHome(Shell.java:438)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:515)
+        ... 25 more
+26/12/06 13:04:41 WARN MetricsSystem: Stopping a MetricsSystem that is not running
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\engine.py", line 30, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\engine.py", line 12, in main
+    s=session(); listener=Progress(); s.streams.addListener(listener); queries=[]
+      ^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\common\spark.py", line 18, in session
+    s=configure_spark_with_delta_pip(builder,extra_packages=['org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3']).getOrCreate()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\sql\session.py", line 497, in getOrCreate
+    sc = SparkContext.getOrCreate(sparkConf)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 515, in getOrCreate
+    SparkContext(conf=conf or SparkConf())
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 203, in __init__
+    self._do_init(
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 296, in _do_init
+    self._jsc = jsc or self._initialize_context(self._conf._jconf)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 421, in _initialize_context
+    return self._jvm.JavaSparkContext(jconf)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\py4j\java_gateway.py", line 1587, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\py4j\protocol.py", line 326, in get_return_value
+    raise Py4JJavaError(
+py4j.protocol.Py4JJavaError: An error occurred while calling None.org.apache.spark.api.java.JavaSparkContext.
+: java.lang.RuntimeException: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.getWinUtilsPath(Shell.java:735)
+        at org.apache.hadoop.util.Shell.getSetPermissionCommand(Shell.java:270)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1139)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1125)
+        at org.apache.spark.util.Utils$.fetchFile(Utils.scala:489)
+        at org.apache.spark.SparkContext.addFile(SparkContext.scala:1790)
+        at org.apache.spark.SparkContext.$anonfun$new$16(SparkContext.scala:528)
+        at org.apache.spark.SparkContext.$anonfun$new$16$adapted(SparkContext.scala:528)
+        at scala.collection.immutable.List.foreach(List.scala:431)
+        at org.apache.spark.SparkContext.<init>(SparkContext.scala:528)
+        at org.apache.spark.api.java.JavaSparkContext.<init>(JavaSparkContext.scala:58)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:247)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:238)
+        at py4j.commands.ConstructorCommand.invokeConstructor(ConstructorCommand.java:80)
+        at py4j.commands.ConstructorCommand.execute(ConstructorCommand.java:69)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.fileNotFoundException(Shell.java:547)
+        at org.apache.hadoop.util.Shell.getHadoopHomeDir(Shell.java:568)
+        at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:591)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:688)
+        at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:79)
+        at org.apache.hadoop.conf.Configuration.getTimeDurationHelper(Configuration.java:1907)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1867)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1840)
+        at org.apache.hadoop.util.ShutdownHookManager.getShutdownTimeout(ShutdownHookManager.java:183)
+        at org.apache.hadoop.util.ShutdownHookManager$HookEntry.<init>(ShutdownHookManager.java:207)
+        at org.apache.hadoop.util.ShutdownHookManager.addShutdownHook(ShutdownHookManager.java:304)
+        at org.apache.spark.util.SparkShutdownHookManager.install(ShutdownHookManager.scala:181)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks$lzycompute(ShutdownHookManager.scala:50)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks(ShutdownHookManager.scala:48)
+        at org.apache.spark.util.ShutdownHookManager$.addShutdownHook(ShutdownHookManager.scala:153)
+        at org.apache.spark.util.ShutdownHookManager$.<init>(ShutdownHookManager.scala:58)
+        at org.apache.spark.util.ShutdownHookManager$.<clinit>(ShutdownHookManager.scala)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:242)
+        at org.apache.spark.util.SparkFileUtils.createTempDir(SparkFileUtils.scala:103)
+        at org.apache.spark.util.SparkFileUtils.createTempDir$(SparkFileUtils.scala:102)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:94)
+        at org.apache.spark.deploy.SparkSubmit.prepareSubmitEnvironment(SparkSubmit.scala:372)
+        at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:964)
+        at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:194)
+        at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:217)
+        at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:91)
+        at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1120)
+        at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1129)
+        at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
+        at org.apache.hadoop.util.Shell.checkHadoopHomeInner(Shell.java:467)
+        at org.apache.hadoop.util.Shell.checkHadoopHome(Shell.java:438)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:515)
+        ... 25 more
 
-  You can now view your Streamlit app in your browser.
+2026-12-06T13:04:41.715+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=20 input=0 output=0 duration=5072.2ms {'pending': 0} ==========
+2026-12-06T13:04:41.810+05:30 INFO py4j.clientserver Closing down clientserver connection
+SUCCESS: The process with PID 50904 (child process of PID 26688) has been terminated.
+SUCCESS: The process with PID 26688 (child process of PID 38520) has been terminated.
+SUCCESS: The process with PID 38520 (child process of PID 720) has been terminated.
+2026-12-06T13:04:46.244+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=21 input=0 output=0 duration=5054.0ms {'pending': 0} ==========
+2026-12-06T13:04:46.820+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=21 input=1 output=1 duration=5072.3ms {'pending': 0} ==========
+2026-12-06T13:04:47.997+05:30 WARNING __main__ RESTART engine previous exit=1
+2026-12-06T13:04:48.045+05:30 INFO __main__ START engine pid=8604
+2026-12-06T13:04:51.308+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=22 input=1 output=1 duration=5050.2ms {'pending': 0} ==========
+2026-12-06T13:04:51.863+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=22 input=0 output=0 duration=5000.5ms {'pending': 0} ==========
+2026-12-06T13:04:56.367+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=23 input=0 output=0 duration=5052.6ms {'pending': 0} ==========
+2026-12-06T13:04:56.932+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=23 input=1 output=1 duration=5053.5ms {'pending': 0} ==========
+2026-12-06T13:05:01.403+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=24 input=1 output=1 duration=5028.8ms {'pending': 0} ==========
+2026-12-06T13:05:01.961+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=24 input=0 output=0 duration=4999.9ms {'pending': 0} ==========
+:: loading settings :: url = jar:file:/C:/Users/2000209446/Downloads/Fintel/.venv-v6/Lib/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: C:\Users\2000209446\.ivy2\cache
+The jars for the packages stored in: C:\Users\2000209446\.ivy2\jars
+io.delta#delta-spark_2.12 added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-ab7b71f7-b54b-4133-aecb-538f43bf7c18;1.0
+        confs: [default]
+        found io.delta#delta-spark_2.12;3.3.2 in central
+        found io.delta#delta-storage;3.3.2 in central
+        found org.antlr#antlr4-runtime;4.9.3 in central
+        found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.kafka#kafka-clients;3.4.1 in central
+        found org.lz4#lz4-java;1.8.0 in central
+        found org.xerial.snappy#snappy-java;1.1.10.5 in central
+        found org.slf4j#slf4j-api;2.0.7 in central
+        found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+        found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+        found commons-logging#commons-logging;1.1.3 in central
+        found com.google.code.findbugs#jsr305;3.0.0 in central
+        found org.apache.commons#commons-pool2;2.11.1 in central
+:: resolution report :: resolve 1420ms :: artifacts dl 84ms
+        :: modules in use:
+        com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+        commons-logging#commons-logging;1.1.3 from central in [default]
+        io.delta#delta-spark_2.12;3.3.2 from central in [default]
+        io.delta#delta-storage;3.3.2 from central in [default]
+        org.antlr#antlr4-runtime;4.9.3 from central in [default]
+        org.apache.commons#commons-pool2;2.11.1 from central in [default]
+        org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+        org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+        org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+        org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.lz4#lz4-java;1.8.0 from central in [default]
+        org.slf4j#slf4j-api;2.0.7 from central in [default]
+        org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+        ---------------------------------------------------------------------
+        |                  |            modules            ||   artifacts   |
+        |       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+        ---------------------------------------------------------------------
+        |      default     |   14  |   0   |   0   |   0   ||   14  |   0   |
+        ---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-ab7b71f7-b54b-4133-aecb-538f43bf7c18
+        confs: [default]
+        0 artifacts copied, 14 already retrieved (0kB/46ms)
+2026-12-06T13:05:06.437+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=25 input=0 output=0 duration=5025.0ms {'pending': 0} ==========
+26/12/06 13:05:06 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+2026-12-06T13:05:06.999+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=25 input=1 output=1 duration=5023.0ms {'pending': 0} ==========
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+2026-12-06T13:05:11.492+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=26 input=1 output=1 duration=5045.8ms {'pending': 0} ==========
+26/12/06 13:05:11 ERROR SparkContext: Error initializing SparkContext.
+java.lang.RuntimeException: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.getWinUtilsPath(Shell.java:735)
+        at org.apache.hadoop.util.Shell.getSetPermissionCommand(Shell.java:270)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1139)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1125)
+        at org.apache.spark.util.Utils$.fetchFile(Utils.scala:489)
+        at org.apache.spark.SparkContext.addFile(SparkContext.scala:1790)
+        at org.apache.spark.SparkContext.$anonfun$new$16(SparkContext.scala:528)
+        at org.apache.spark.SparkContext.$anonfun$new$16$adapted(SparkContext.scala:528)
+        at scala.collection.immutable.List.foreach(List.scala:431)
+        at org.apache.spark.SparkContext.<init>(SparkContext.scala:528)
+        at org.apache.spark.api.java.JavaSparkContext.<init>(JavaSparkContext.scala:58)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:247)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:238)
+        at py4j.commands.ConstructorCommand.invokeConstructor(ConstructorCommand.java:80)
+        at py4j.commands.ConstructorCommand.execute(ConstructorCommand.java:69)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.fileNotFoundException(Shell.java:547)
+        at org.apache.hadoop.util.Shell.getHadoopHomeDir(Shell.java:568)
+        at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:591)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:688)
+        at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:79)
+        at org.apache.hadoop.conf.Configuration.getTimeDurationHelper(Configuration.java:1907)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1867)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1840)
+        at org.apache.hadoop.util.ShutdownHookManager.getShutdownTimeout(ShutdownHookManager.java:183)
+        at org.apache.hadoop.util.ShutdownHookManager$HookEntry.<init>(ShutdownHookManager.java:207)
+        at org.apache.hadoop.util.ShutdownHookManager.addShutdownHook(ShutdownHookManager.java:304)
+        at org.apache.spark.util.SparkShutdownHookManager.install(ShutdownHookManager.scala:181)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks$lzycompute(ShutdownHookManager.scala:50)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks(ShutdownHookManager.scala:48)
+        at org.apache.spark.util.ShutdownHookManager$.addShutdownHook(ShutdownHookManager.scala:153)
+        at org.apache.spark.util.ShutdownHookManager$.<init>(ShutdownHookManager.scala:58)
+        at org.apache.spark.util.ShutdownHookManager$.<clinit>(ShutdownHookManager.scala)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:242)
+        at org.apache.spark.util.SparkFileUtils.createTempDir(SparkFileUtils.scala:103)
+        at org.apache.spark.util.SparkFileUtils.createTempDir$(SparkFileUtils.scala:102)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:94)
+        at org.apache.spark.deploy.SparkSubmit.prepareSubmitEnvironment(SparkSubmit.scala:372)
+        at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:964)
+        at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:194)
+        at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:217)
+        at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:91)
+        at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1120)
+        at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1129)
+        at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
+        at org.apache.hadoop.util.Shell.checkHadoopHomeInner(Shell.java:467)
+        at org.apache.hadoop.util.Shell.checkHadoopHome(Shell.java:438)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:515)
+        ... 25 more
+26/12/06 13:05:11 WARN MetricsSystem: Stopping a MetricsSystem that is not running
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\engine.py", line 30, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\engine.py", line 12, in main
+    s=session(); listener=Progress(); s.streams.addListener(listener); queries=[]
+      ^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\common\spark.py", line 18, in session
+    s=configure_spark_with_delta_pip(builder,extra_packages=['org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3']).getOrCreate()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\sql\session.py", line 497, in getOrCreate
+    sc = SparkContext.getOrCreate(sparkConf)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 515, in getOrCreate
+    SparkContext(conf=conf or SparkConf())
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 203, in __init__
+    self._do_init(
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 296, in _do_init
+    self._jsc = jsc or self._initialize_context(self._conf._jconf)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 421, in _initialize_context
+    return self._jvm.JavaSparkContext(jconf)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\py4j\java_gateway.py", line 1587, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\py4j\protocol.py", line 326, in get_return_value
+    raise Py4JJavaError(
+py4j.protocol.Py4JJavaError: An error occurred while calling None.org.apache.spark.api.java.JavaSparkContext.
+: java.lang.RuntimeException: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.getWinUtilsPath(Shell.java:735)
+        at org.apache.hadoop.util.Shell.getSetPermissionCommand(Shell.java:270)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1139)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1125)
+        at org.apache.spark.util.Utils$.fetchFile(Utils.scala:489)
+        at org.apache.spark.SparkContext.addFile(SparkContext.scala:1790)
+        at org.apache.spark.SparkContext.$anonfun$new$16(SparkContext.scala:528)
+        at org.apache.spark.SparkContext.$anonfun$new$16$adapted(SparkContext.scala:528)
+        at scala.collection.immutable.List.foreach(List.scala:431)
+        at org.apache.spark.SparkContext.<init>(SparkContext.scala:528)
+        at org.apache.spark.api.java.JavaSparkContext.<init>(JavaSparkContext.scala:58)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:247)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:238)
+        at py4j.commands.ConstructorCommand.invokeConstructor(ConstructorCommand.java:80)
+        at py4j.commands.ConstructorCommand.execute(ConstructorCommand.java:69)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.fileNotFoundException(Shell.java:547)
+        at org.apache.hadoop.util.Shell.getHadoopHomeDir(Shell.java:568)
+        at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:591)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:688)
+        at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:79)
+        at org.apache.hadoop.conf.Configuration.getTimeDurationHelper(Configuration.java:1907)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1867)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1840)
+        at org.apache.hadoop.util.ShutdownHookManager.getShutdownTimeout(ShutdownHookManager.java:183)
+        at org.apache.hadoop.util.ShutdownHookManager$HookEntry.<init>(ShutdownHookManager.java:207)
+        at org.apache.hadoop.util.ShutdownHookManager.addShutdownHook(ShutdownHookManager.java:304)
+        at org.apache.spark.util.SparkShutdownHookManager.install(ShutdownHookManager.scala:181)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks$lzycompute(ShutdownHookManager.scala:50)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks(ShutdownHookManager.scala:48)
+        at org.apache.spark.util.ShutdownHookManager$.addShutdownHook(ShutdownHookManager.scala:153)
+        at org.apache.spark.util.ShutdownHookManager$.<init>(ShutdownHookManager.scala:58)
+        at org.apache.spark.util.ShutdownHookManager$.<clinit>(ShutdownHookManager.scala)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:242)
+        at org.apache.spark.util.SparkFileUtils.createTempDir(SparkFileUtils.scala:103)
+        at org.apache.spark.util.SparkFileUtils.createTempDir$(SparkFileUtils.scala:102)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:94)
+        at org.apache.spark.deploy.SparkSubmit.prepareSubmitEnvironment(SparkSubmit.scala:372)
+        at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:964)
+        at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:194)
+        at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:217)
+        at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:91)
+        at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1120)
+        at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1129)
+        at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
+        at org.apache.hadoop.util.Shell.checkHadoopHomeInner(Shell.java:467)
+        at org.apache.hadoop.util.Shell.checkHadoopHome(Shell.java:438)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:515)
+        ... 25 more
 
-  URL: http://127.0.0.1:8501
+2026-12-06T13:05:11.867+05:30 INFO py4j.clientserver Closing down clientserver connection
+2026-12-06T13:05:12.057+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=26 input=0 output=0 duration=5048.9ms {'pending': 0} ==========
+SUCCESS: The process with PID 39776 (child process of PID 15076) has been terminated.
+SUCCESS: The process with PID 15076 (child process of PID 46596) has been terminated.
+SUCCESS: The process with PID 46596 (child process of PID 44772) has been terminated.
+2026-12-06T13:05:16.607+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=27 input=0 output=0 duration=5016.0ms {'pending': 0} ==========
+2026-12-06T13:05:17.136+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=27 input=1 output=1 duration=5031.3ms {'pending': 0} ==========
+2026-12-06T13:05:17.368+05:30 WARNING __main__ RESTART engine previous exit=1
+2026-12-06T13:05:17.679+05:30 INFO __main__ START engine pid=25636
+2026-12-06T13:05:21.663+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=28 input=1 output=1 duration=5050.3ms {'pending': 0} ==========
+2026-12-06T13:05:22.200+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=28 input=0 output=0 duration=5034.8ms {'pending': 0} ==========
+2026-12-06T13:05:26.678+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=29 input=0 output=0 duration=5006.6ms {'pending': 0} ==========
+2026-12-06T13:05:27.351+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=29 input=1 output=1 duration=5077.9ms {'pending': 0} ==========
+2026-12-06T13:05:31.731+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=30 input=1 output=1 duration=5039.9ms {'pending': 0} ==========
+2026-12-06T13:05:32.424+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=30 input=0 output=0 duration=5057.9ms {'pending': 0} ==========
+2026-12-06 13:05:35.933 Please replace `use_container_width` with `width`.
 
-2026-12-06T13:03:02.859+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542382812 input=7 output=7 duration=6899.6ms {} ==========
-2026-12-06T13:03:02.861+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542382809 input=None output=None duration=7469.9ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:03.876+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542383870 input=None output=None duration=3914.2ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:04.788+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542384769 input=None output=None duration=4813.2ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:04.990+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=1 input=12 output=12 duration=5083.1ms {'pending': 0} ==========
-2026-12-06T13:03:05.018+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=1 input=0 output=0 duration=4994.2ms {'pending': 0} ==========
-2026-12-06T13:03:05.486+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542385467 input=None output=None duration=5510.7ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:05.512+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542385491 input=1 output=1 duration=2623.1ms {} ==========
-2026-12-06T13:03:06.736+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542386730 input=4 output=4 duration=3861.8ms {} ==========
-2026-12-06T13:03:07.291+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542387271 input=10 output=10 duration=4402.7ms {} ==========
-2026-12-06T13:03:08.125+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542388119 input=None output=None duration=2632.4ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:08.694+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542388673 input=4 output=4 duration=5804.1ms {} ==========
-2026-12-06T13:03:08.794+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542388771 input=None output=None duration=3284.2ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:09.281+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542389257 input=None output=None duration=3768.7ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:10.009+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=2 input=27 output=27 duration=5007.5ms {'pending': 0} ==========
-2026-12-06T13:03:10.099+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542390093 input=8 output=8 duration=2798.4ms {} ==========
-2026-12-06T13:03:10.111+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=2 input=1 output=1 duration=5048.6ms {'pending': 0} ==========
-2026-12-06T13:03:10.613+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542390592 input=None output=None duration=5104.3ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:10.842+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542390808 input=10 output=10 duration=3513.8ms {} ==========
-2026-12-06T13:03:11.830+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542391825 input=53 output=53 duration=4529.4ms {} ==========
-2026-12-06T13:03:12.252+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542392231 input=None output=None duration=2949.7ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:12.581+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542392561 input=1 output=1 duration=3862.3ms {} ==========
-2026-12-06T13:03:12.747+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796542392725 input=None output=None duration=3444.6ms {'error': 'SSLError'} ==========
-2026-12-06T13:03:14.594+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796542394577 input=24 output=24 duration=1994.8ms {} ==========
-2026-12-06T13:03:15.067+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=3 input=88 output=88 duration=5052.0ms {'pending': 0} ==========
-2026-12-06T13:03:15.206+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=3 input=0 output=0 duration=5033.2ms {'pending': 0} ==========
-2026-12-06T13:03:20.171+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=4 input=1 output=1 duration=5048.0ms {'pending': 0} ==========
-2026-12-06T13:03:20.451+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=4 input=1 output=1 duration=5098.2ms {'pending': 0} ==========
-2026-12-06T13:03:25.316+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=5 input=0 output=0 duration=5039.1ms {'pending': 0} ==========
-2026-12-06T13:03:25.533+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=5 input=0 output=0 duration=5054.1ms {'pending': 0} ==========
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:05:36.790+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=31 input=0 output=0 duration=5041.2ms {'pending': 0} ==========
+:: loading settings :: url = jar:file:/C:/Users/2000209446/Downloads/Fintel/.venv-v6/Lib/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+2026-12-06T13:05:37.469+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=31 input=1 output=1 duration=4995.2ms {'pending': 0} ==========
+Ivy Default Cache set to: C:\Users\2000209446\.ivy2\cache
+The jars for the packages stored in: C:\Users\2000209446\.ivy2\jars
+io.delta#delta-spark_2.12 added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-b76fd1d0-5ee2-427c-bfa1-be8b512348ca;1.0
+        confs: [default]
+2026-12-06 13:05:37.911 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+        found io.delta#delta-spark_2.12;3.3.2 in central
+2026-12-06 13:05:38.770 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+        found io.delta#delta-storage;3.3.2 in central
+        found org.antlr#antlr4-runtime;4.9.3 in central
+        found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.kafka#kafka-clients;3.4.1 in central
+        found org.lz4#lz4-java;1.8.0 in central
+        found org.xerial.snappy#snappy-java;1.1.10.5 in central
+        found org.slf4j#slf4j-api;2.0.7 in central
+        found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+        found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+        found commons-logging#commons-logging;1.1.3 in central
+        found com.google.code.findbugs#jsr305;3.0.0 in central
+        found org.apache.commons#commons-pool2;2.11.1 in central
+:: resolution report :: resolve 3272ms :: artifacts dl 248ms
+        :: modules in use:
+        com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+        commons-logging#commons-logging;1.1.3 from central in [default]
+        io.delta#delta-spark_2.12;3.3.2 from central in [default]
+        io.delta#delta-storage;3.3.2 from central in [default]
+        org.antlr#antlr4-runtime;4.9.3 from central in [default]
+        org.apache.commons#commons-pool2;2.11.1 from central in [default]
+        org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+        org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+        org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+        org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.lz4#lz4-java;1.8.0 from central in [default]
+        org.slf4j#slf4j-api;2.0.7 from central in [default]
+        org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+        ---------------------------------------------------------------------
+        |                  |            modules            ||   artifacts   |
+        |       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+        ---------------------------------------------------------------------
+        |      default     |   14  |   0   |   0   |   0   ||   14  |   0   |
+        ---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-b76fd1d0-5ee2-427c-bfa1-be8b512348ca
+        confs: [default]
+        0 artifacts copied, 14 already retrieved (0kB/52ms)
+26/12/06 13:05:41 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+2026-12-06T13:05:41.833+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=32 input=1 output=1 duration=5004.7ms {'pending': 0} ==========
+2026-12-06T13:05:42.580+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=32 input=0 output=0 duration=5069.8ms {'pending': 0} ==========
+2026-12-06 13:05:42.988 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 13:05:43.555 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+2026-12-06T13:05:46.883+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=33 input=0 output=0 duration=5038.8ms {'pending': 0} ==========
+26/12/06 13:05:47 ERROR SparkContext: Error initializing SparkContext.
+java.lang.RuntimeException: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.getWinUtilsPath(Shell.java:735)
+        at org.apache.hadoop.util.Shell.getSetPermissionCommand(Shell.java:270)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1139)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1125)
+        at org.apache.spark.util.Utils$.fetchFile(Utils.scala:489)
+        at org.apache.spark.SparkContext.addFile(SparkContext.scala:1790)
+        at org.apache.spark.SparkContext.$anonfun$new$16(SparkContext.scala:528)
+        at org.apache.spark.SparkContext.$anonfun$new$16$adapted(SparkContext.scala:528)
+        at scala.collection.immutable.List.foreach(List.scala:431)
+        at org.apache.spark.SparkContext.<init>(SparkContext.scala:528)
+        at org.apache.spark.api.java.JavaSparkContext.<init>(JavaSparkContext.scala:58)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:247)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:238)
+        at py4j.commands.ConstructorCommand.invokeConstructor(ConstructorCommand.java:80)
+        at py4j.commands.ConstructorCommand.execute(ConstructorCommand.java:69)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.fileNotFoundException(Shell.java:547)
+        at org.apache.hadoop.util.Shell.getHadoopHomeDir(Shell.java:568)
+        at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:591)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:688)
+        at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:79)
+        at org.apache.hadoop.conf.Configuration.getTimeDurationHelper(Configuration.java:1907)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1867)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1840)
+        at org.apache.hadoop.util.ShutdownHookManager.getShutdownTimeout(ShutdownHookManager.java:183)
+        at org.apache.hadoop.util.ShutdownHookManager$HookEntry.<init>(ShutdownHookManager.java:207)
+        at org.apache.hadoop.util.ShutdownHookManager.addShutdownHook(ShutdownHookManager.java:304)
+        at org.apache.spark.util.SparkShutdownHookManager.install(ShutdownHookManager.scala:181)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks$lzycompute(ShutdownHookManager.scala:50)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks(ShutdownHookManager.scala:48)
+        at org.apache.spark.util.ShutdownHookManager$.addShutdownHook(ShutdownHookManager.scala:153)
+        at org.apache.spark.util.ShutdownHookManager$.<init>(ShutdownHookManager.scala:58)
+        at org.apache.spark.util.ShutdownHookManager$.<clinit>(ShutdownHookManager.scala)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:242)
+        at org.apache.spark.util.SparkFileUtils.createTempDir(SparkFileUtils.scala:103)
+        at org.apache.spark.util.SparkFileUtils.createTempDir$(SparkFileUtils.scala:102)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:94)
+        at org.apache.spark.deploy.SparkSubmit.prepareSubmitEnvironment(SparkSubmit.scala:372)
+        at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:964)
+        at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:194)
+        at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:217)
+        at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:91)
+        at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1120)
+        at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1129)
+        at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
+        at org.apache.hadoop.util.Shell.checkHadoopHomeInner(Shell.java:467)
+        at org.apache.hadoop.util.Shell.checkHadoopHome(Shell.java:438)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:515)
+        ... 25 more
+26/12/06 13:05:47 WARN MetricsSystem: Stopping a MetricsSystem that is not running
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\engine.py", line 30, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\engine.py", line 12, in main
+    s=session(); listener=Progress(); s.streams.addListener(listener); queries=[]
+      ^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\common\spark.py", line 18, in session
+    s=configure_spark_with_delta_pip(builder,extra_packages=['org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3']).getOrCreate()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\sql\session.py", line 497, in getOrCreate
+    sc = SparkContext.getOrCreate(sparkConf)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 515, in getOrCreate
+    SparkContext(conf=conf or SparkConf())
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 203, in __init__
+    self._do_init(
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 296, in _do_init
+    self._jsc = jsc or self._initialize_context(self._conf._jconf)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 421, in _initialize_context
+    return self._jvm.JavaSparkContext(jconf)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\py4j\java_gateway.py", line 1587, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\py4j\protocol.py", line 326, in get_return_value
+    raise Py4JJavaError(
+py4j.protocol.Py4JJavaError: An error occurred while calling None.org.apache.spark.api.java.JavaSparkContext.
+: java.lang.RuntimeException: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.getWinUtilsPath(Shell.java:735)
+        at org.apache.hadoop.util.Shell.getSetPermissionCommand(Shell.java:270)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1139)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1125)
+        at org.apache.spark.util.Utils$.fetchFile(Utils.scala:489)
+        at org.apache.spark.SparkContext.addFile(SparkContext.scala:1790)
+        at org.apache.spark.SparkContext.$anonfun$new$16(SparkContext.scala:528)
+        at org.apache.spark.SparkContext.$anonfun$new$16$adapted(SparkContext.scala:528)
+        at scala.collection.immutable.List.foreach(List.scala:431)
+        at org.apache.spark.SparkContext.<init>(SparkContext.scala:528)
+        at org.apache.spark.api.java.JavaSparkContext.<init>(JavaSparkContext.scala:58)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:247)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:238)
+        at py4j.commands.ConstructorCommand.invokeConstructor(ConstructorCommand.java:80)
+        at py4j.commands.ConstructorCommand.execute(ConstructorCommand.java:69)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.fileNotFoundException(Shell.java:547)
+        at org.apache.hadoop.util.Shell.getHadoopHomeDir(Shell.java:568)
+        at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:591)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:688)
+        at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:79)
+        at org.apache.hadoop.conf.Configuration.getTimeDurationHelper(Configuration.java:1907)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1867)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1840)
+        at org.apache.hadoop.util.ShutdownHookManager.getShutdownTimeout(ShutdownHookManager.java:183)
+        at org.apache.hadoop.util.ShutdownHookManager$HookEntry.<init>(ShutdownHookManager.java:207)
+        at org.apache.hadoop.util.ShutdownHookManager.addShutdownHook(ShutdownHookManager.java:304)
+        at org.apache.spark.util.SparkShutdownHookManager.install(ShutdownHookManager.scala:181)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks$lzycompute(ShutdownHookManager.scala:50)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks(ShutdownHookManager.scala:48)
+        at org.apache.spark.util.ShutdownHookManager$.addShutdownHook(ShutdownHookManager.scala:153)
+        at org.apache.spark.util.ShutdownHookManager$.<init>(ShutdownHookManager.scala:58)
+        at org.apache.spark.util.ShutdownHookManager$.<clinit>(ShutdownHookManager.scala)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:242)
+        at org.apache.spark.util.SparkFileUtils.createTempDir(SparkFileUtils.scala:103)
+        at org.apache.spark.util.SparkFileUtils.createTempDir$(SparkFileUtils.scala:102)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:94)
+        at org.apache.spark.deploy.SparkSubmit.prepareSubmitEnvironment(SparkSubmit.scala:372)
+        at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:964)
+        at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:194)
+        at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:217)
+        at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:91)
+        at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1120)
+        at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1129)
+        at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
+        at org.apache.hadoop.util.Shell.checkHadoopHomeInner(Shell.java:467)
+        at org.apache.hadoop.util.Shell.checkHadoopHome(Shell.java:438)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:515)
+        ... 25 more
+
+2026-12-06T13:05:47.654+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=33 input=1 output=1 duration=5030.0ms {'pending': 0} ==========
+2026-12-06T13:05:47.703+05:30 INFO py4j.clientserver Closing down clientserver connection
+SUCCESS: The process with PID 11040 (child process of PID 39376) has been terminated.
+SUCCESS: The process with PID 39376 (child process of PID 43788) has been terminated.
+SUCCESS: The process with PID 43788 (child process of PID 48224) has been terminated.
+2026-12-06 13:05:48.347 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 13:05:48.742 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:05:51.893+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=34 input=1 output=1 duration=5009.3ms {'pending': 0} ==========
+2026-12-06T13:05:52.670+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=34 input=0 output=0 duration=5003.8ms {'pending': 0} ==========
+2026-12-06 13:05:53.109 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 13:05:53.578 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:05:54.117+05:30 WARNING __main__ RESTART engine previous exit=1
+2026-12-06T13:05:54.173+05:30 INFO __main__ START engine pid=51548
+2026-12-06T13:05:56.912+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=35 input=0 output=0 duration=5009.4ms {'pending': 0} ==========
+2026-12-06T13:05:57.702+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=35 input=1 output=1 duration=5010.9ms {'pending': 0} ==========
+2026-12-06 13:05:58.117 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 13:05:58.431 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:06:01.926+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=36 input=1 output=1 duration=5009.1ms {'pending': 0} ==========
+2026-12-06T13:06:02.756+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=36 input=0 output=0 duration=5014.8ms {'pending': 0} ==========
+2026-12-06 13:06:03.213 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 13:06:03.688 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:06:06.955+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=37 input=0 output=0 duration=5018.6ms {'pending': 0} ==========
+2026-12-06T13:06:07.845+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=37 input=1 output=1 duration=5056.7ms {'pending': 0} ==========
+2026-12-06 13:06:08.453 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 13:06:09.161 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+:: loading settings :: url = jar:file:/C:/Users/2000209446/Downloads/Fintel/.venv-v6/Lib/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: C:\Users\2000209446\.ivy2\cache
+The jars for the packages stored in: C:\Users\2000209446\.ivy2\jars
+io.delta#delta-spark_2.12 added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-fd0d902b-e1bd-4f84-8ccb-9b76cb09dd70;1.0
+        confs: [default]
+        found io.delta#delta-spark_2.12;3.3.2 in central
+        found io.delta#delta-storage;3.3.2 in central
+        found org.antlr#antlr4-runtime;4.9.3 in central
+        found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.kafka#kafka-clients;3.4.1 in central
+        found org.lz4#lz4-java;1.8.0 in central
+        found org.xerial.snappy#snappy-java;1.1.10.5 in central
+        found org.slf4j#slf4j-api;2.0.7 in central
+        found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+        found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+        found commons-logging#commons-logging;1.1.3 in central
+2026-12-06T13:06:11.981+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=38 input=1 output=1 duration=5018.2ms {'pending': 0} ==========
+        found com.google.code.findbugs#jsr305;3.0.0 in central
+        found org.apache.commons#commons-pool2;2.11.1 in central
+:: resolution report :: resolve 2013ms :: artifacts dl 113ms
+        :: modules in use:
+        com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+        commons-logging#commons-logging;1.1.3 from central in [default]
+        io.delta#delta-spark_2.12;3.3.2 from central in [default]
+        io.delta#delta-storage;3.3.2 from central in [default]
+        org.antlr#antlr4-runtime;4.9.3 from central in [default]
+        org.apache.commons#commons-pool2;2.11.1 from central in [default]
+        org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+        org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+        org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+        org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.lz4#lz4-java;1.8.0 from central in [default]
+        org.slf4j#slf4j-api;2.0.7 from central in [default]
+        org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+        ---------------------------------------------------------------------
+        |                  |            modules            ||   artifacts   |
+        |       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+        ---------------------------------------------------------------------
+        |      default     |   14  |   0   |   0   |   0   ||   14  |   0   |
+        ---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-fd0d902b-e1bd-4f84-8ccb-9b76cb09dd70
+        confs: [default]
+        0 artifacts copied, 14 already retrieved (0kB/51ms)
+2026-12-06T13:06:12.845+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=38 input=0 output=0 duration=4992.0ms {'pending': 0} ==========
+26/12/06 13:06:13 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+2026-12-06 13:06:14.126 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+2026-12-06 13:06:15.054 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T13:06:16.982+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=39 input=0 output=0 duration=4994.6ms {'pending': 0} ==========
+2026-12-06T13:06:17.930+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=39 input=1 output=1 duration=5071.2ms {'pending': 0} ==========
+26/12/06 13:06:18 ERROR SparkContext: Error initializing SparkContext.
+java.lang.RuntimeException: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.getWinUtilsPath(Shell.java:735)
+        at org.apache.hadoop.util.Shell.getSetPermissionCommand(Shell.java:270)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1139)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1125)
+        at org.apache.spark.util.Utils$.fetchFile(Utils.scala:489)
+        at org.apache.spark.SparkContext.addFile(SparkContext.scala:1790)
+        at org.apache.spark.SparkContext.$anonfun$new$16(SparkContext.scala:528)
+        at org.apache.spark.SparkContext.$anonfun$new$16$adapted(SparkContext.scala:528)
+        at scala.collection.immutable.List.foreach(List.scala:431)
+        at org.apache.spark.SparkContext.<init>(SparkContext.scala:528)
+        at org.apache.spark.api.java.JavaSparkContext.<init>(JavaSparkContext.scala:58)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:247)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:238)
+        at py4j.commands.ConstructorCommand.invokeConstructor(ConstructorCommand.java:80)
+        at py4j.commands.ConstructorCommand.execute(ConstructorCommand.java:69)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.fileNotFoundException(Shell.java:547)
+        at org.apache.hadoop.util.Shell.getHadoopHomeDir(Shell.java:568)
+        at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:591)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:688)
+        at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:79)
+        at org.apache.hadoop.conf.Configuration.getTimeDurationHelper(Configuration.java:1907)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1867)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1840)
+        at org.apache.hadoop.util.ShutdownHookManager.getShutdownTimeout(ShutdownHookManager.java:183)
+        at org.apache.hadoop.util.ShutdownHookManager$HookEntry.<init>(ShutdownHookManager.java:207)
+        at org.apache.hadoop.util.ShutdownHookManager.addShutdownHook(ShutdownHookManager.java:304)
+        at org.apache.spark.util.SparkShutdownHookManager.install(ShutdownHookManager.scala:181)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks$lzycompute(ShutdownHookManager.scala:50)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks(ShutdownHookManager.scala:48)
+        at org.apache.spark.util.ShutdownHookManager$.addShutdownHook(ShutdownHookManager.scala:153)
+        at org.apache.spark.util.ShutdownHookManager$.<init>(ShutdownHookManager.scala:58)
+        at org.apache.spark.util.ShutdownHookManager$.<clinit>(ShutdownHookManager.scala)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:242)
+        at org.apache.spark.util.SparkFileUtils.createTempDir(SparkFileUtils.scala:103)
+        at org.apache.spark.util.SparkFileUtils.createTempDir$(SparkFileUtils.scala:102)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:94)
+        at org.apache.spark.deploy.SparkSubmit.prepareSubmitEnvironment(SparkSubmit.scala:372)
+        at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:964)
+        at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:194)
+        at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:217)
+        at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:91)
+        at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1120)
+        at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1129)
+        at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
+        at org.apache.hadoop.util.Shell.checkHadoopHomeInner(Shell.java:467)
+        at org.apache.hadoop.util.Shell.checkHadoopHome(Shell.java:438)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:515)
+        ... 25 more
+2026-12-06 13:06:18.836 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+26/12/06 13:06:19 WARN MetricsSystem: Stopping a MetricsSystem that is not running
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\engine.py", line 30, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\engine.py", line 12, in main
+    s=session(); listener=Progress(); s.streams.addListener(listener); queries=[]
+      ^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\fintel_v6\common\spark.py", line 18, in session
+    s=configure_spark_with_delta_pip(builder,extra_packages=['org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3']).getOrCreate()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\sql\session.py", line 497, in getOrCreate
+    sc = SparkContext.getOrCreate(sparkConf)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 515, in getOrCreate
+    SparkContext(conf=conf or SparkConf())
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 203, in __init__
+    self._do_init(
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 296, in _do_init
+    self._jsc = jsc or self._initialize_context(self._conf._jconf)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\pyspark\context.py", line 421, in _initialize_context
+    return self._jvm.JavaSparkContext(jconf)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\py4j\java_gateway.py", line 1587, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209446\Downloads\Fintel\.venv-v6\Lib\site-packages\py4j\protocol.py", line 326, in get_return_value
+    raise Py4JJavaError(
+py4j.protocol.Py4JJavaError: An error occurred while calling None.org.apache.spark.api.java.JavaSparkContext.
+: java.lang.RuntimeException: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.getWinUtilsPath(Shell.java:735)
+        at org.apache.hadoop.util.Shell.getSetPermissionCommand(Shell.java:270)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1139)
+        at org.apache.hadoop.fs.FileUtil.chmod(FileUtil.java:1125)
+        at org.apache.spark.util.Utils$.fetchFile(Utils.scala:489)
+        at org.apache.spark.SparkContext.addFile(SparkContext.scala:1790)
+        at org.apache.spark.SparkContext.$anonfun$new$16(SparkContext.scala:528)
+        at org.apache.spark.SparkContext.$anonfun$new$16$adapted(SparkContext.scala:528)
+        at scala.collection.immutable.List.foreach(List.scala:431)
+        at org.apache.spark.SparkContext.<init>(SparkContext.scala:528)
+        at org.apache.spark.api.java.JavaSparkContext.<init>(JavaSparkContext.scala:58)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:247)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:238)
+        at py4j.commands.ConstructorCommand.invokeConstructor(ConstructorCommand.java:80)
+        at py4j.commands.ConstructorCommand.execute(ConstructorCommand.java:69)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+        at org.apache.hadoop.util.Shell.fileNotFoundException(Shell.java:547)
+        at org.apache.hadoop.util.Shell.getHadoopHomeDir(Shell.java:568)
+        at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:591)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:688)
+        at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:79)
+        at org.apache.hadoop.conf.Configuration.getTimeDurationHelper(Configuration.java:1907)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1867)
+        at org.apache.hadoop.conf.Configuration.getTimeDuration(Configuration.java:1840)
+        at org.apache.hadoop.util.ShutdownHookManager.getShutdownTimeout(ShutdownHookManager.java:183)
+        at org.apache.hadoop.util.ShutdownHookManager$HookEntry.<init>(ShutdownHookManager.java:207)
+        at org.apache.hadoop.util.ShutdownHookManager.addShutdownHook(ShutdownHookManager.java:304)
+        at org.apache.spark.util.SparkShutdownHookManager.install(ShutdownHookManager.scala:181)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks$lzycompute(ShutdownHookManager.scala:50)
+        at org.apache.spark.util.ShutdownHookManager$.shutdownHooks(ShutdownHookManager.scala:48)
+        at org.apache.spark.util.ShutdownHookManager$.addShutdownHook(ShutdownHookManager.scala:153)
+        at org.apache.spark.util.ShutdownHookManager$.<init>(ShutdownHookManager.scala:58)
+        at org.apache.spark.util.ShutdownHookManager$.<clinit>(ShutdownHookManager.scala)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:242)
+        at org.apache.spark.util.SparkFileUtils.createTempDir(SparkFileUtils.scala:103)
+        at org.apache.spark.util.SparkFileUtils.createTempDir$(SparkFileUtils.scala:102)
+        at org.apache.spark.util.Utils$.createTempDir(Utils.scala:94)
+        at org.apache.spark.deploy.SparkSubmit.prepareSubmitEnvironment(SparkSubmit.scala:372)
+        at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:964)
+        at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:194)
+        at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:217)
+        at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:91)
+        at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1120)
+        at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1129)
+        at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
+        at org.apache.hadoop.util.Shell.checkHadoopHomeInner(Shell.java:467)
+        at org.apache.hadoop.util.Shell.checkHadoopHome(Shell.java:438)
+        at org.apache.hadoop.util.Shell.<clinit>(Shell.java:515)
+        ... 25 more
+
+2026-12-06T13:06:19.169+05:30 INFO py4j.clientserver Closing down clientserver connection
+2026-12-06 13:06:19.210 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+SUCCESS: The process with PID 9368 (child process of PID 35764) has been terminated.
+SUCCESS: The process with PID 35764 (child process of PID 51264) has been terminated.
+SUCCESS: The process with PID 51264 (child process of PID 30836) has been terminated.
