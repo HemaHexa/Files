@@ -1,53 +1,50 @@
-C:\Users\2000209446\Downloads\Fintel>type fintel_v6\silver\stock.py
+C:\Users\2000209446\Downloads\Fintel>type fintel_v6\bronze\job.py & type fintel_v6\common\spark.py
 from pyspark.sql import functions as F
-from ..common.settings import DATA,MODE
-from ..common.spark import delta_sink,ensure
-SCHEMA='kind string,symbol string,event_id string,price double,volume double,volume_kind string,event_time string,fetched_at string,source string,timestamp_quality string,mode string,control boolean,snapshot boolean'
-def build(raw):
-    d=raw.withColumn('d',F.from_json('raw_payload',SCHEMA)).select('topic','partition','offset','bronze_ingested_at','raw_payload','d.*')
-    d=d.withColumn('event_time',F.to_timestamp('event_time')).withColumn('fetched_at',F.to_timestamp('fetched_at'))
-    valid=(F.col('event_id').isNotNull() & F.col('symbol').isNotNull() & F.col('event_time').isNotNull() &
-        F.col('fetched_at').isNotNull() & ((F.col('control')==True) | ((F.col('mode')==MODE)&(F.col('price')>0)&~F.isnan('price')&(F.col('price')<float('inf')))))
-    return d.withColumn('valid',F.coalesce(valid,F.lit(False)))
-def start(s):
-    d=build(s.readStream.format('delta').load(str(DATA/'bronze'/'stock')))
-    good=(d.where('valid').withWatermark('event_time','10 minutes').dropDuplicatesWithinWatermark(['event_id'])
-          .drop('raw_payload','valid').withColumn('silver_processed_at',F.current_timestamp()))
-    bad=d.where('NOT valid')
-    gp=DATA/'silver'/'stock'; bp=DATA/'silver'/'stock_rejected'
-    ensure(s,gp,good.schema); ensure(s,bp,bad.schema)
-    return [delta_sink(good,'silver_stock',gp),delta_sink(bad,'silver_stock_rejected',bp)]
-
-C:\Users\2000209446\Downloads\Fintel>type fintel_v6\engine.py      
-import logging,signal,threading,time
-from .common.settings import log_setup
-from .common.spark import session
-from .bronze import job as bronze
-from .silver import stock,news
-from .gold import job as gold,serving
-from .audit.progress import Progress
-LOG=logging.getLogger(__name__)
-def main():
-    log_setup(); stop=threading.Event()
-    for sig in (signal.SIGTERM,signal.SIGINT): signal.signal(sig,lambda *_:stop.set())
-    s=session(); listener=Progress(); s.streams.addListener(listener); queries=[]
-    try:
-        # Warm NLP before starting the full workload. Single Spark context.
-        queries.extend([bronze.start(s,'stock'),bronze.start(s,'news')])
-        queries.extend(stock.start(s))
-        queries.append(news.start(s))
-        queries.extend(gold.start(s))
-        queries.extend(serving.all_queries(s))
-        LOG.info('=========== ALL %d STREAMING QUERIES STARTED ===========',len(queries))
-        while not stop.wait(1):
-            for q in queries:
-                if not q.isActive:
-                    raise RuntimeError('Streaming query stopped: '+q.name+' '+str(q.exception()))
-    finally:
-        for q in reversed(queries):
-            try: q.stop()
-            except Exception: LOG.exception('Query stop failed')
-        s.stop()
-if __name__=='__main__': main()
+from ..common.settings import BROKER,DATA,STOCK_TOPIC,NEWS_TOPIC
+from ..common.spark import ensure,delta_sink
+import os
+def start(spark,kind):
+    topic=STOCK_TOPIC if kind=='stock' else NEWS_TOPIC
+    cap=os.getenv('STOCK_MAX_OFFSETS','1000') if kind=='stock' else os.getenv('NEWS_MAX_OFFSETS','16')
+    raw=(spark.readStream.format('kafka').option('kafka.bootstrap.servers',BROKER).option('subscribe',topic)
+        .option('startingOffsets','earliest').option('failOnDataLoss','true').option('maxOffsetsPerTrigger',cap).load()
+        .select('topic','partition','offset',F.col('timestamp').alias('kafka_timestamp'),
+                F.col('key').cast('string').alias('kafka_key'),F.col('value').cast('string').alias('raw_payload'),
+                F.current_timestamp().alias('bronze_ingested_at')))
+    path=DATA/'bronze'/kind
+    ensure(spark,path,raw.schema)
+    return delta_sink(raw,'bronze_'+kind,path)
+import os,uuid
+from pathlib import Path
+from pyspark.sql import SparkSession
+from delta import configure_spark_with_delta_pip
+from .settings import DATA
+def session():
+    os.environ.setdefault('SPARK_LOCAL_IP','127.0.0.1')
+    builder=(SparkSession.builder.appName('FinTel V6').master(os.getenv('SPARK_MASTER','local[3]'))
+        .config('spark.driver.memory',os.getenv('SPARK_DRIVER_MEMORY','3g'))
+        .config('spark.sql.session.timeZone','UTC')
+        .config('spark.sql.shuffle.partitions',os.getenv('SPARK_SHUFFLE_PARTITIONS','4'))
+        .config('spark.sql.extensions','io.delta.sql.DeltaSparkSessionExtension')
+        .config('spark.sql.catalog.spark_catalog','org.apache.spark.sql.delta.catalog.DeltaCatalog')
+        .config('spark.python.worker.reuse','true')
+        .config('spark.sql.execution.arrow.pyspark.enabled','true')
+        .config('spark.ui.enabled','false')
+        .config('spark.scheduler.mode','FAIR'))
+    s=configure_spark_with_delta_pip(builder,extra_packages=['org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3']).getOrCreate()
+    s.sparkContext.setLogLevel('WARN')
+    return s
+def ensure(s,path,schema):
+    if not (Path(path)/'_delta_log').exists():
+        s.createDataFrame([],schema).write.format('delta').mode('errorifexists').save(str(path))
+def lineage(name):
+    p=DATA/'checkpoints'/name/'fintel-lineage'
+    p.parent.mkdir(parents=True,exist_ok=True)
+    if not p.exists(): p.write_text(uuid.uuid4().hex)
+    return p.read_text().strip()
+def delta_sink(df,name,path,trigger=None):
+    return (df.writeStream.format('delta').queryName(name).outputMode('append')
+        .option('checkpointLocation',str(DATA/'checkpoints'/name))
+        .trigger(processingTime=trigger or os.getenv('TRIGGER_SECONDS','1')+' seconds').start(str(path)))
 
 C:\Users\2000209446\Downloads\Fintel>
