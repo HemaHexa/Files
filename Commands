@@ -1,73 +1,47 @@
-
-C:\kafka>
 C:\kafka>cd /d C:\kafka
 
 C:\kafka> 
-C:\kafka>echo ================= STOCK-PRICES =================
-================= STOCK-PRICES =================
+C:\kafka>echo ================ STOCK-PRICES ================
+================ STOCK-PRICES ================
 
-C:\kafka>kafka-topics.bat --bootstrap-server localhost:9092 --describe --topic stock-prices
-2026-12-06T10:22:16.839195400Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-Topic: stock-prices     TopicId: rSfWYetMRLKOFCofHOb2LQ PartitionCount: 3       ReplicationFactor: 1    Configs: min.insync.replicas=1,segment.bytes=1073741824
-        Topic: stock-prices     Partition: 0    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr: 
-        Topic: stock-prices     Partition: 1    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr: 
-        Topic: stock-prices     Partition: 2    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr: 
-
-C:\kafka>kafka-run-class.bat kafka.tools.GetOffsetShell --broker-list localhost:9092 --topic stock-prices
-Error: Could not find or load main class kafka.tools.GetOffsetShell
-Caused by: java.lang.ClassNotFoundException: kafka.tools.GetOffsetShell
+C:\kafka>kafka-get-offsets.bat --bootstrap-server localhost:9092 --topic stock-prices --time -1
+2026-12-06T10:28:21.311647900Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
+stock-prices:0:736439
+stock-prices:1:737257
+stock-prices:2:741692
 
 C:\kafka> 
-C:\kafka>echo ================= MARKET-TICKS =================
-================= MARKET-TICKS =================
+C:\kafka>echo ================ MARKET-TICKS ================
+================ MARKET-TICKS ================
 
-C:\kafka>kafka-topics.bat --bootstrap-server localhost:9092 --describe --topic market-ticks
-2026-12-06T10:22:46.634842700Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-Topic: market-ticks     TopicId: 9mnbw4znSee1BE4JJTCr_g PartitionCount: 3       ReplicationFactor: 1    Configs: min.insync.replicas=1,segment.bytes=1073741824
-        Topic: market-ticks     Partition: 0    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr: 
-        Topic: market-ticks     Partition: 1    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr: 
-        Topic: market-ticks     Partition: 2    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr: 
-
-C:\kafka>kafka-run-class.bat kafka.tools.GetOffsetShell --broker-list localhost:9092 --topic market-ticks
-Error: Could not find or load main class kafka.tools.GetOffsetShell
-Caused by: java.lang.ClassNotFoundException: kafka.tools.GetOffsetShell
+C:\kafka>kafka-get-offsets.bat --bootstrap-server localhost:9092 --topic market-ticks --time -1
+2026-12-06T10:28:50.196771700Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
+market-ticks:0:329163
+market-ticks:1:397365
+market-ticks:2:131998
 
 C:\kafka> 
-C:\kafka>echo ================= MARKET-TICKS-SIM =================
-================= MARKET-TICKS-SIM =================
+C:\kafka>echo ================ MARKET-TICKS-SIM ================
+================ MARKET-TICKS-SIM ================
 
-C:\kafka>kafka-topics.bat --bootstrap-server localhost:9092 --describe --topic market-ticks-sim
-2026-12-06T10:23:19.817332600Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-Topic: market-ticks-sim TopicId: atZJ3ey8SVeksdi6hcb1Ng PartitionCount: 3       ReplicationFactor: 1    Configs: min.insync.replicas=1,segment.bytes=1073741824
-        Topic: market-ticks-sim Partition: 0    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr: 
-        Topic: market-ticks-sim Partition: 1    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr: 
-        Topic: market-ticks-sim Partition: 2    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr: 
-
-C:\kafka>kafka-run-class.bat kafka.tools.GetOffsetShell --broker-list localhost:9092 --topic market-ticks-sim
-Error: Could not find or load main class kafka.tools.GetOffsetShell
-Caused by: java.lang.ClassNotFoundException: kafka.tools.GetOffsetShell
+C:\kafka>kafka-get-offsets.bat --bootstrap-server localhost:9092 --topic market-ticks-sim --time -1
+2026-12-06T10:29:00.521479200Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
+market-ticks-sim:0:0
+market-ticks-sim:1:165
+market-ticks-sim:2:0
 
 C:\kafka> 
-C:\kafka>echo ================= CONSUMER GROUPS =================
-================= CONSUMER GROUPS =================
+C:\kafka>echo ================ CONSUMER GROUP DETAILS ================
+================ CONSUMER GROUP DETAILS ================
 
-C:\kafka>kafka-consumer-groups.bat --bootstrap-server localhost:9092 --list
-2026-12-06T10:23:50.129571700Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-fintel-bronze-news-consumer
+C:\kafka>kafka-consumer-groups.bat --bootstrap-server localhost:9092 --describe --all-groups
+2026-12-06T10:29:12.409713900Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
 
-C:\kafka> 
-C:\kafka>echo ================= ALL KAFKA TOPICS =================
-================= ALL KAFKA TOPICS =================
+Consumer group 'fintel-bronze-news-consumer' has no active members.
 
-C:\kafka>kafka-topics.bat --bootstrap-server localhost:9092 --list
-2026-12-06T10:24:08.345640900Z main ERROR Reconfiguration failed: No configuration found for '5e2de80c' at 'null' in 'null'
-__consumer_offsets
-latest-news-snapshot
-market-ticks
-market-ticks-sim
-raw-news-events
-raw-news-events-sim
-stock-prices
+GROUP                       TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+fintel-bronze-news-consumer raw-news-events 0          372             426             54              -               -               -
+fintel-bronze-news-consumer raw-news-events 1          365             1132            767             -               -               -
+fintel-bronze-news-consumer raw-news-events 2          324             345             21              -               -               -
 
 C:\kafka> 
-C:\kafka>
